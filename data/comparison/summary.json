@@ -1,0 +1,1807 @@
+{
+  "generated_at": "2026-12-17T17:00:27+08:00",
+  "sources": {
+    "site": {
+      "url": "https://nlc.chinanutri.cn/fq/",
+      "file": "data/site/foods.json",
+      "generated_at": "2026-12-17T16:59:07+08:00",
+      "count": 1356
+    },
+    "repo": {
+      "url": "https://github.com/Sanotsu/china-food-composition-data",
+      "file": "data/repo/repo_foods.json",
+      "generated_at": "2026-12-17T17:00:27+08:00",
+      "count": 1677,
+      "snapshot": {
+        "repository": "https://github.com/Sanotsu/china-food-composition-data",
+        "folder": "json_data_v3_20260825_qwen38max_kimi_k3_fixed_en",
+        "commit": "d15675c27582748307023b7ee7aca2a63fc52756",
+        "note": "数据为《中国食物成分表标准版（第6版）》相关表格的截图，由仓库作者用视觉模型识别、交叉校验并人工校正。仓库 README 提示识别结果不保证绝对一致。"
+      }
+    }
+  },
+  "matching": {
+    "normalization": "NFKC 全半角统一，去除空白和间隔号；严格同名匹配，不强行匹配名称变体",
+    "site_records": 1356,
+    "repo_records": 1677,
+    "site_items_with_same_name_repo": 602,
+    "repo_items_with_same_name_site": 608,
+    "unique_pairs": 590,
+    "ambiguous_site_items": 12,
+    "unmatched_site_items": 754,
+    "unmatched_repo_items": 1069
+  },
+  "fields": {
+    "site_numeric_fields": 31,
+    "common_fields": 26,
+    "site_only_fields": [
+      "碘(I)",
+      "饱和脂肪酸(SFA)",
+      "单不饱和脂肪酸(MUFA)",
+      "多不饱和脂肪酸(PUFA)",
+      "合计(Total)"
+    ],
+    "repo_only_numeric_fields": [
+      "energyKCal",
+      "retinol",
+      "vitaminE1",
+      "vitaminE2",
+      "vitaminE3"
+    ],
+    "repo_metadata_fields": [
+      "foodCode",
+      "foodName",
+      "englishName",
+      "remark"
+    ]
+  },
+  "cells": {
+    "total": 15340,
+    "equal": 10943,
+    "different": 4397,
+    "equal_rate": 0.713364,
+    "different_rate": 0.286636,
+    "numeric_total": 11900,
+    "numeric_equal": 10564,
+    "numeric_different": 1336,
+    "numeric_difference_rate": 0.112269,
+    "reasons": {
+      "numeric_equal": 10564,
+      "numeric_different": 1336,
+      "site_empty_repo_numeric": 1179,
+      "site_empty_repo_marker": 1226,
+      "site_marker_repo_numeric": 498,
+      "both_marker_different": 25,
+      "both_marker_equal": 373,
+      "site_numeric_repo_marker": 132,
+      "both_empty": 6,
+      "site_numeric_repo_empty": 1
+    }
+  },
+  "foods": {
+    "fully_equal": 1,
+    "fully_equal_foods": [
+      {
+        "site_id": 977,
+        "site_name": "脱脂甜炼乳",
+        "repo_foodCode": "109006",
+        "repo_name": "脱脂甜炼乳"
+      }
+    ],
+    "difference_field_count_distribution": {
+      "0": 1,
+      "2": 7,
+      "3": 16,
+      "4": 69,
+      "5": 147,
+      "6": 103,
+      "7": 80,
+      "8": 60,
+      "9": 20,
+      "10": 10,
+      "11": 5,
+      "12": 7,
+      "13": 12,
+      "14": 2,
+      "15": 5,
+      "16": 3,
+      "17": 6,
+      "18": 1,
+      "19": 3,
+      "20": 3,
+      "21": 5,
+      "22": 6,
+      "23": 5,
+      "24": 3,
+      "25": 7,
+      "26": 4
+    }
+  },
+  "energy": {
+    "numeric_different_count": 299,
+    "median_relative_difference": 0.0125
+  },
+  "per_field": [
+    {
+      "site_field": "食部(Edible)",
+      "site_field_cn": "食部",
+      "site_unit": "%",
+      "repo_field": "edible",
+      "repo_label": "食部",
+      "repo_unit": "%",
+      "cells": 590,
+      "equal": 573,
+      "different": 17,
+      "numeric_cells": 586,
+      "numeric_equal": 573,
+      "numeric_different": 13,
+      "reasons": {
+        "numeric_equal": 573,
+        "numeric_different": 13,
+        "site_empty_repo_numeric": 4
+      },
+      "equal_rate": 0.971186,
+      "numeric_difference_rate": 0.022184
+    },
+    {
+      "site_field": "水分(Water)",
+      "site_field_cn": "水分",
+      "site_unit": "g",
+      "repo_field": "water",
+      "repo_label": "水分",
+      "repo_unit": "g",
+      "cells": 590,
+      "equal": 554,
+      "different": 36,
+      "numeric_cells": 588,
+      "numeric_equal": 552,
+      "numeric_different": 36,
+      "reasons": {
+        "numeric_different": 36,
+        "numeric_equal": 552,
+        "both_marker_equal": 2
+      },
+      "equal_rate": 0.938983,
+      "numeric_difference_rate": 0.061224
+    },
+    {
+      "site_field": "能量(Energy)",
+      "site_field_cn": "能量",
+      "site_unit": "kJ",
+      "repo_field": "energyKJ",
+      "repo_label": "能量",
+      "repo_unit": "kJ",
+      "cells": 590,
+      "equal": 284,
+      "different": 306,
+      "numeric_cells": 583,
+      "numeric_equal": 284,
+      "numeric_different": 299,
+      "reasons": {
+        "numeric_different": 299,
+        "numeric_equal": 284,
+        "site_numeric_repo_marker": 6,
+        "site_numeric_repo_empty": 1
+      },
+      "equal_rate": 0.481356,
+      "numeric_difference_rate": 0.512864
+    },
+    {
+      "site_field": "蛋白质(Protein)",
+      "site_field_cn": "蛋白质",
+      "site_unit": "g",
+      "repo_field": "protein",
+      "repo_label": "蛋白质",
+      "repo_unit": "g",
+      "cells": 590,
+      "equal": 542,
+      "different": 48,
+      "numeric_cells": 577,
+      "numeric_equal": 541,
+      "numeric_different": 36,
+      "reasons": {
+        "numeric_different": 36,
+        "numeric_equal": 541,
+        "site_empty_repo_marker": 10,
+        "site_empty_repo_numeric": 2,
+        "both_empty": 1
+      },
+      "equal_rate": 0.918644,
+      "numeric_difference_rate": 0.062392
+    },
+    {
+      "site_field": "脂肪(Fat)",
+      "site_field_cn": "脂肪",
+      "site_unit": "g",
+      "repo_field": "fat",
+      "repo_label": "脂肪",
+      "repo_unit": "g",
+      "cells": 590,
+      "equal": 544,
+      "different": 46,
+      "numeric_cells": 566,
+      "numeric_equal": 543,
+      "numeric_different": 23,
+      "reasons": {
+        "numeric_different": 23,
+        "numeric_equal": 543,
+        "site_empty_repo_marker": 17,
+        "site_empty_repo_numeric": 6,
+        "both_empty": 1
+      },
+      "equal_rate": 0.922034,
+      "numeric_difference_rate": 0.040636
+    },
+    {
+      "site_field": "胆固醇(Cholesterol)",
+      "site_field_cn": "胆固醇",
+      "site_unit": "mg",
+      "repo_field": "cholesterol",
+      "repo_label": "胆固醇",
+      "repo_unit": "mg",
+      "cells": 590,
+      "equal": 213,
+      "different": 377,
+      "numeric_cells": 202,
+      "numeric_equal": 193,
+      "numeric_different": 9,
+      "reasons": {
+        "site_empty_repo_numeric": 299,
+        "site_empty_repo_marker": 17,
+        "site_marker_repo_numeric": 51,
+        "numeric_equal": 193,
+        "numeric_different": 9,
+        "both_marker_equal": 20,
+        "site_numeric_repo_marker": 1
+      },
+      "equal_rate": 0.361017,
+      "numeric_difference_rate": 0.044554
+    },
+    {
+      "site_field": "灰分(Ash)",
+      "site_field_cn": "灰分",
+      "site_unit": "g",
+      "repo_field": "ash",
+      "repo_label": "灰分",
+      "repo_unit": "g",
+      "cells": 590,
+      "equal": 547,
+      "different": 43,
+      "numeric_cells": 570,
+      "numeric_equal": 539,
+      "numeric_different": 31,
+      "reasons": {
+        "numeric_equal": 539,
+        "numeric_different": 31,
+        "site_empty_repo_marker": 12,
+        "both_marker_equal": 8
+      },
+      "equal_rate": 0.927119,
+      "numeric_difference_rate": 0.054386
+    },
+    {
+      "site_field": "碳水化合物(CHO)",
+      "site_field_cn": "碳水化合物",
+      "site_unit": "g",
+      "repo_field": "CHO",
+      "repo_label": "碳水化合物",
+      "repo_unit": "g",
+      "cells": 590,
+      "equal": 490,
+      "different": 100,
+      "numeric_cells": 551,
+      "numeric_equal": 490,
+      "numeric_different": 61,
+      "reasons": {
+        "numeric_different": 61,
+        "numeric_equal": 490,
+        "site_marker_repo_numeric": 31,
+        "site_numeric_repo_marker": 8
+      },
+      "equal_rate": 0.830508,
+      "numeric_difference_rate": 0.110708
+    },
+    {
+      "site_field": "总膳食纤维(Dietary fiber)",
+      "site_field_cn": "总膳食纤维",
+      "site_unit": "g",
+      "repo_field": "dietaryFiber",
+      "repo_label": "膳食纤维",
+      "repo_unit": "g",
+      "cells": 590,
+      "equal": 16,
+      "different": 574,
+      "numeric_cells": 28,
+      "numeric_equal": 16,
+      "numeric_different": 12,
+      "reasons": {
+        "site_empty_repo_marker": 39,
+        "site_empty_repo_numeric": 492,
+        "site_numeric_repo_marker": 30,
+        "site_marker_repo_numeric": 1,
+        "numeric_different": 12,
+        "numeric_equal": 16
+      },
+      "equal_rate": 0.027119,
+      "numeric_difference_rate": 0.428571
+    },
+    {
+      "site_field": "胡萝卜素(Carotene)",
+      "site_field_cn": "胡萝卜素",
+      "site_unit": "μg",
+      "repo_field": "carotene",
+      "repo_label": "胡萝卜素",
+      "repo_unit": "μg",
+      "cells": 590,
+      "equal": 254,
+      "different": 336,
+      "numeric_cells": 218,
+      "numeric_equal": 207,
+      "numeric_different": 11,
+      "reasons": {
+        "site_empty_repo_numeric": 130,
+        "site_empty_repo_marker": 180,
+        "numeric_equal": 207,
+        "site_numeric_repo_marker": 7,
+        "both_marker_equal": 47,
+        "numeric_different": 11,
+        "site_marker_repo_numeric": 2,
+        "both_marker_different": 6
+      },
+      "equal_rate": 0.430508,
+      "numeric_difference_rate": 0.050459
+    },
+    {
+      "site_field": "维生素A(Vitamin)",
+      "site_field_cn": "维生素A",
+      "site_unit": "μg",
+      "repo_field": "vitaminA",
+      "repo_label": "维生素A",
+      "repo_unit": "μg",
+      "cells": 590,
+      "equal": 138,
+      "different": 452,
+      "numeric_cells": 168,
+      "numeric_equal": 127,
+      "numeric_different": 41,
+      "reasons": {
+        "site_empty_repo_numeric": 194,
+        "site_empty_repo_marker": 170,
+        "numeric_equal": 127,
+        "site_numeric_repo_marker": 24,
+        "numeric_different": 41,
+        "both_marker_different": 2,
+        "site_marker_repo_numeric": 21,
+        "both_marker_equal": 11
+      },
+      "equal_rate": 0.233898,
+      "numeric_difference_rate": 0.244048
+    },
+    {
+      "site_field": "α-TE",
+      "site_field_cn": "α-TE",
+      "site_unit": "mg",
+      "repo_field": "vitaminETotal",
+      "repo_label": "维生素E总量",
+      "repo_unit": "mg",
+      "cells": 590,
+      "equal": 149,
+      "different": 441,
+      "numeric_cells": 29,
+      "numeric_equal": 4,
+      "numeric_different": 25,
+      "reasons": {
+        "site_marker_repo_numeric": 392,
+        "both_marker_different": 10,
+        "both_marker_equal": 145,
+        "site_numeric_repo_marker": 14,
+        "numeric_different": 25,
+        "numeric_equal": 4
+      },
+      "equal_rate": 0.252542,
+      "numeric_difference_rate": 0.862069
+    },
+    {
+      "site_field": "硫胺素(Thiamin)",
+      "site_field_cn": "硫胺素",
+      "site_unit": "mg",
+      "repo_field": "thiamin",
+      "repo_label": "硫胺素",
+      "repo_unit": "mg",
+      "cells": 590,
+      "equal": 486,
+      "different": 104,
+      "numeric_cells": 514,
+      "numeric_equal": 481,
+      "numeric_different": 33,
+      "reasons": {
+        "numeric_different": 33,
+        "numeric_equal": 481,
+        "site_empty_repo_marker": 69,
+        "both_marker_equal": 4,
+        "both_empty": 1,
+        "site_numeric_repo_marker": 2
+      },
+      "equal_rate": 0.823729,
+      "numeric_difference_rate": 0.064202
+    },
+    {
+      "site_field": "核黄素(Riboflavin)",
+      "site_field_cn": "核黄素",
+      "site_unit": "mg",
+      "repo_field": "riboflavin",
+      "repo_label": "核黄素",
+      "repo_unit": "mg",
+      "cells": 590,
+      "equal": 522,
+      "different": 68,
+      "numeric_cells": 549,
+      "numeric_equal": 517,
+      "numeric_different": 32,
+      "reasons": {
+        "numeric_different": 32,
+        "numeric_equal": 517,
+        "site_empty_repo_marker": 35,
+        "both_marker_equal": 3,
+        "both_empty": 2,
+        "site_numeric_repo_marker": 1
+      },
+      "equal_rate": 0.884746,
+      "numeric_difference_rate": 0.058288
+    },
+    {
+      "site_field": "烟酸(Niacin)",
+      "site_field_cn": "烟酸",
+      "site_unit": "mg",
+      "repo_field": "niacin",
+      "repo_label": "烟酸",
+      "repo_unit": "mg",
+      "cells": 590,
+      "equal": 488,
+      "different": 102,
+      "numeric_cells": 503,
+      "numeric_equal": 471,
+      "numeric_different": 32,
+      "reasons": {
+        "numeric_different": 32,
+        "numeric_equal": 471,
+        "site_empty_repo_marker": 64,
+        "site_empty_repo_numeric": 2,
+        "both_marker_equal": 17,
+        "site_numeric_repo_marker": 4
+      },
+      "equal_rate": 0.827119,
+      "numeric_difference_rate": 0.063618
+    },
+    {
+      "site_field": "维生素C(Vitamin C)",
+      "site_field_cn": "维生素C",
+      "site_unit": "mg",
+      "repo_field": "vitaminC",
+      "repo_label": "维生素C",
+      "repo_unit": "mg",
+      "cells": 590,
+      "equal": 240,
+      "different": 350,
+      "numeric_cells": 212,
+      "numeric_equal": 200,
+      "numeric_different": 12,
+      "reasons": {
+        "site_empty_repo_numeric": 46,
+        "numeric_equal": 200,
+        "site_empty_repo_marker": 262,
+        "site_numeric_repo_marker": 23,
+        "numeric_different": 12,
+        "both_marker_equal": 40,
+        "both_marker_different": 7
+      },
+      "equal_rate": 0.40678,
+      "numeric_difference_rate": 0.056604
+    },
+    {
+      "site_field": "钙(Ca)",
+      "site_field_cn": "钙",
+      "site_unit": "mg",
+      "repo_field": "Ca",
+      "repo_label": "钙",
+      "repo_unit": "mg",
+      "cells": 590,
+      "equal": 544,
+      "different": 46,
+      "numeric_cells": 569,
+      "numeric_equal": 543,
+      "numeric_different": 26,
+      "reasons": {
+        "numeric_equal": 543,
+        "site_empty_repo_marker": 20,
+        "numeric_different": 26,
+        "both_marker_equal": 1
+      },
+      "equal_rate": 0.922034,
+      "numeric_difference_rate": 0.045694
+    },
+    {
+      "site_field": "磷(P)",
+      "site_field_cn": "磷",
+      "site_unit": "mg",
+      "repo_field": "P",
+      "repo_label": "磷",
+      "repo_unit": "mg",
+      "cells": 590,
+      "equal": 541,
+      "different": 49,
+      "numeric_cells": 570,
+      "numeric_equal": 539,
+      "numeric_different": 31,
+      "reasons": {
+        "numeric_different": 31,
+        "numeric_equal": 539,
+        "site_empty_repo_marker": 18,
+        "both_marker_equal": 1,
+        "both_empty": 1
+      },
+      "equal_rate": 0.916949,
+      "numeric_difference_rate": 0.054386
+    },
+    {
+      "site_field": "钾(K)",
+      "site_field_cn": "钾",
+      "site_unit": "mg",
+      "repo_field": "K",
+      "repo_label": "钾",
+      "repo_unit": "mg",
+      "cells": 590,
+      "equal": 535,
+      "different": 55,
+      "numeric_cells": 559,
+      "numeric_equal": 533,
+      "numeric_different": 26,
+      "reasons": {
+        "numeric_equal": 533,
+        "site_empty_repo_marker": 28,
+        "numeric_different": 26,
+        "both_marker_equal": 2,
+        "site_numeric_repo_marker": 1
+      },
+      "equal_rate": 0.90678,
+      "numeric_difference_rate": 0.046512
+    },
+    {
+      "site_field": "钠(Na)",
+      "site_field_cn": "钠",
+      "site_unit": "mg",
+      "repo_field": "Na",
+      "repo_label": "钠",
+      "repo_unit": "mg",
+      "cells": 590,
+      "equal": 531,
+      "different": 59,
+      "numeric_cells": 555,
+      "numeric_equal": 528,
+      "numeric_different": 27,
+      "reasons": {
+        "numeric_equal": 528,
+        "numeric_different": 27,
+        "site_empty_repo_marker": 31,
+        "both_marker_equal": 3,
+        "site_numeric_repo_marker": 1
+      },
+      "equal_rate": 0.9,
+      "numeric_difference_rate": 0.048649
+    },
+    {
+      "site_field": "镁(Mg)",
+      "site_field_cn": "镁",
+      "site_unit": "mg",
+      "repo_field": "Mg",
+      "repo_label": "镁",
+      "repo_unit": "mg",
+      "cells": 590,
+      "equal": 526,
+      "different": 64,
+      "numeric_cells": 543,
+      "numeric_equal": 519,
+      "numeric_different": 24,
+      "reasons": {
+        "numeric_equal": 519,
+        "site_empty_repo_marker": 39,
+        "numeric_different": 24,
+        "both_marker_equal": 7,
+        "site_numeric_repo_marker": 1
+      },
+      "equal_rate": 0.891525,
+      "numeric_difference_rate": 0.044199
+    },
+    {
+      "site_field": "铁(Fe)",
+      "site_field_cn": "铁",
+      "site_unit": "mg",
+      "repo_field": "Fe",
+      "repo_label": "铁",
+      "repo_unit": "mg",
+      "cells": 590,
+      "equal": 529,
+      "different": 61,
+      "numeric_cells": 564,
+      "numeric_equal": 527,
+      "numeric_different": 37,
+      "reasons": {
+        "numeric_different": 37,
+        "numeric_equal": 527,
+        "site_empty_repo_marker": 22,
+        "both_marker_equal": 2,
+        "site_numeric_repo_marker": 2
+      },
+      "equal_rate": 0.89661,
+      "numeric_difference_rate": 0.065603
+    },
+    {
+      "site_field": "锌(Zn)",
+      "site_field_cn": "锌",
+      "site_unit": "mg",
+      "repo_field": "Zn",
+      "repo_label": "锌",
+      "repo_unit": "mg",
+      "cells": 590,
+      "equal": 519,
+      "different": 71,
+      "numeric_cells": 551,
+      "numeric_equal": 513,
+      "numeric_different": 38,
+      "reasons": {
+        "numeric_different": 38,
+        "numeric_equal": 513,
+        "site_empty_repo_marker": 33,
+        "both_marker_equal": 6
+      },
+      "equal_rate": 0.879661,
+      "numeric_difference_rate": 0.068966
+    },
+    {
+      "site_field": "硒(Se)",
+      "site_field_cn": "硒",
+      "site_unit": "μg",
+      "repo_field": "Se",
+      "repo_label": "硒",
+      "repo_unit": "μg",
+      "cells": 590,
+      "equal": 161,
+      "different": 429,
+      "numeric_cells": 499,
+      "numeric_equal": 142,
+      "numeric_different": 357,
+      "reasons": {
+        "numeric_different": 357,
+        "numeric_equal": 142,
+        "site_empty_repo_marker": 67,
+        "site_numeric_repo_marker": 2,
+        "both_marker_equal": 19,
+        "site_empty_repo_numeric": 3
+      },
+      "equal_rate": 0.272881,
+      "numeric_difference_rate": 0.715431
+    },
+    {
+      "site_field": "铜(Cu)",
+      "site_field_cn": "铜",
+      "site_unit": "mg",
+      "repo_field": "Cu",
+      "repo_label": "铜",
+      "repo_unit": "mg",
+      "cells": 590,
+      "equal": 519,
+      "different": 71,
+      "numeric_cells": 535,
+      "numeric_equal": 504,
+      "numeric_different": 31,
+      "reasons": {
+        "numeric_different": 31,
+        "numeric_equal": 504,
+        "site_empty_repo_marker": 36,
+        "both_marker_equal": 15,
+        "site_numeric_repo_marker": 3,
+        "site_empty_repo_numeric": 1
+      },
+      "equal_rate": 0.879661,
+      "numeric_difference_rate": 0.057944
+    },
+    {
+      "site_field": "锰(Mn)",
+      "site_field_cn": "锰",
+      "site_unit": "mg",
+      "repo_field": "Mn",
+      "repo_label": "锰",
+      "repo_unit": "mg",
+      "cells": 590,
+      "equal": 498,
+      "different": 92,
+      "numeric_cells": 511,
+      "numeric_equal": 478,
+      "numeric_different": 33,
+      "reasons": {
+        "numeric_different": 33,
+        "numeric_equal": 478,
+        "site_empty_repo_marker": 57,
+        "both_marker_equal": 20,
+        "site_numeric_repo_marker": 2
+      },
+      "equal_rate": 0.844068,
+      "numeric_difference_rate": 0.064579
+    }
+  ],
+  "examples": {
+    "水分(Water)": {
+      "numeric": [
+        {
+          "site_name": "小麦粉(标准粉)",
+          "repo_foodCode": "011206",
+          "site_value": "12.7g",
+          "repo_value": "9.9"
+        },
+        {
+          "site_name": "挂面(富强粉)",
+          "repo_foodCode": "011313",
+          "site_value": "12.7g",
+          "repo_value": "10.2"
+        },
+        {
+          "site_name": "面条(富强粉，切面)",
+          "repo_foodCode": "011316",
+          "site_value": "29.2g",
+          "repo_value": "29.0"
+        }
+      ],
+      "other": []
+    },
+    "能量(Energy)": {
+      "numeric": [
+        {
+          "site_name": "小麦粉(标准粉)",
+          "repo_foodCode": "011206",
+          "site_value": "1478kJ",
+          "repo_value": "1531"
+        },
+        {
+          "site_name": "小麦粉(富强粉，特一粉)",
+          "repo_foodCode": "011202",
+          "site_value": "1489kJ",
+          "repo_value": "1467"
+        },
+        {
+          "site_name": "挂面(标准粉)",
+          "repo_foodCode": "011302",
+          "site_value": "1475kJ",
+          "repo_value": "1454"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "艾蒿",
+          "repo_foodCode": "048001",
+          "site_value": "231kJ",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "白花菜",
+          "repo_foodCode": "048002",
+          "site_value": "107kJ",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "白花桔梗",
+          "repo_foodCode": "048003",
+          "site_value": "325kJ",
+          "repo_value": "—"
+        }
+      ]
+    },
+    "蛋白质(Protein)": {
+      "numeric": [
+        {
+          "site_name": "小麦粉(标准粉)",
+          "repo_foodCode": "011206",
+          "site_value": "11.2g",
+          "repo_value": "15.7"
+        },
+        {
+          "site_name": "挂面(富强粉)",
+          "repo_foodCode": "011313",
+          "site_value": "9.6g",
+          "repo_value": "13.0"
+        },
+        {
+          "site_name": "面条(富强粉，切面)",
+          "repo_foodCode": "011316",
+          "site_value": "9.3g",
+          "repo_value": "8.9"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "艾蒿",
+          "repo_foodCode": "048001",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "白花菜",
+          "repo_foodCode": "048002",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "白花桔梗",
+          "repo_foodCode": "048003",
+          "site_value": "",
+          "repo_value": "—"
+        }
+      ]
+    },
+    "脂肪(Fat)": {
+      "numeric": [
+        {
+          "site_name": "小麦粉(标准粉)",
+          "repo_foodCode": "011206",
+          "site_value": "1.5g",
+          "repo_value": "2.5"
+        },
+        {
+          "site_name": "挂面(富强粉)",
+          "repo_foodCode": "011313",
+          "site_value": "0.6g",
+          "repo_value": "1.5"
+        },
+        {
+          "site_name": "面条(富强粉，切面)",
+          "repo_foodCode": "011316",
+          "site_value": "1.1g",
+          "repo_value": "0.4"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "团粉[芡粉]",
+          "repo_foodCode": "022104",
+          "site_value": "",
+          "repo_value": "Tr"
+        },
+        {
+          "site_name": "藕粉",
+          "repo_foodCode": "022105",
+          "site_value": "",
+          "repo_value": "Tr"
+        },
+        {
+          "site_name": "水萝卜[脆萝卜]",
+          "repo_foodCode": "041108",
+          "site_value": "",
+          "repo_value": "Tr"
+        }
+      ]
+    },
+    "胆固醇(Cholesterol)": {
+      "numeric": [
+        {
+          "site_name": "猪肝",
+          "repo_foodCode": "081214",
+          "site_value": "288mg",
+          "repo_value": "180"
+        },
+        {
+          "site_name": "猪舌[口条]",
+          "repo_foodCode": "081215",
+          "site_value": "158mg",
+          "repo_value": "230"
+        },
+        {
+          "site_name": "叉烧肉",
+          "repo_foodCode": "081321",
+          "site_value": "68mg",
+          "repo_value": "37"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "小麦粉(标准粉)",
+          "repo_foodCode": "011206",
+          "site_value": "",
+          "repo_value": "0"
+        },
+        {
+          "site_name": "小麦粉(富强粉，特一粉)",
+          "repo_foodCode": "011202",
+          "site_value": "",
+          "repo_value": "0"
+        },
+        {
+          "site_name": "挂面(标准粉)",
+          "repo_foodCode": "011302",
+          "site_value": "",
+          "repo_value": "0"
+        }
+      ]
+    },
+    "碳水化合物(CHO)": {
+      "numeric": [
+        {
+          "site_name": "小麦粉(标准粉)",
+          "repo_foodCode": "011206",
+          "site_value": "73.6g",
+          "repo_value": "70.9"
+        },
+        {
+          "site_name": "挂面(富强粉)",
+          "repo_foodCode": "011313",
+          "site_value": "76.0g",
+          "repo_value": "74.7"
+        },
+        {
+          "site_name": "面条(富强粉，切面)",
+          "repo_foodCode": "011316",
+          "site_value": "59.9g",
+          "repo_value": "60.7"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "豆腐脑[老豆腐]",
+          "repo_foodCode": "031305",
+          "site_value": "Tr",
+          "repo_value": "0.0"
+        },
+        {
+          "site_name": "白花桔梗",
+          "repo_foodCode": "048003",
+          "site_value": "19.1g",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "百里香(鲜)",
+          "repo_foodCode": "048007",
+          "site_value": "17.2g",
+          "repo_value": "—"
+        }
+      ]
+    },
+    "总膳食纤维(Dietary fiber)": {
+      "numeric": [
+        {
+          "site_name": "秋葵[黄秋葵、羊角豆]",
+          "repo_foodCode": "043126",
+          "site_value": "4.40g",
+          "repo_value": "1.8"
+        },
+        {
+          "site_name": "飞碟瓜",
+          "repo_foodCode": "043222",
+          "site_value": "2.50g",
+          "repo_value": "1.6"
+        },
+        {
+          "site_name": "南瓜(栗面)",
+          "repo_foodCode": "043227",
+          "site_value": "2.70g",
+          "repo_value": "2.6"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "小麦粉(标准粉)",
+          "repo_foodCode": "011206",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "小麦粉(富强粉，特一粉)",
+          "repo_foodCode": "011202",
+          "site_value": "",
+          "repo_value": "0.6"
+        },
+        {
+          "site_name": "挂面(标准粉)",
+          "repo_foodCode": "011302",
+          "site_value": "",
+          "repo_value": "1.6"
+        }
+      ]
+    },
+    "胡萝卜素(Carotene)": {
+      "numeric": [
+        {
+          "site_name": "青萝卜",
+          "repo_foodCode": "041113",
+          "site_value": "60.0μg",
+          "repo_value": "88"
+        },
+        {
+          "site_name": "豇豆",
+          "repo_foodCode": "042119",
+          "site_value": "250.0μg",
+          "repo_value": "526"
+        },
+        {
+          "site_name": "绿豆芽",
+          "repo_foodCode": "042206",
+          "site_value": "20.0μg",
+          "repo_value": "11"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "小麦粉(标准粉)",
+          "repo_foodCode": "011206",
+          "site_value": "",
+          "repo_value": "0"
+        },
+        {
+          "site_name": "小麦粉(富强粉，特一粉)",
+          "repo_foodCode": "011202",
+          "site_value": "",
+          "repo_value": "0"
+        },
+        {
+          "site_name": "挂面(标准粉)",
+          "repo_foodCode": "011302",
+          "site_value": "",
+          "repo_value": "—"
+        }
+      ]
+    },
+    "维生素A(Vitamin)": {
+      "numeric": [
+        {
+          "site_name": "鹰嘴豆[桃豆]",
+          "repo_foodCode": "039401",
+          "site_value": "0.0μg",
+          "repo_value": "7"
+        },
+        {
+          "site_name": "樱桃番茄[小西红柿]",
+          "repo_foodCode": "043120",
+          "site_value": "0.0μg",
+          "repo_value": "28"
+        },
+        {
+          "site_name": "甜椒[灯笼椒、柿子椒]",
+          "repo_foodCode": "043124",
+          "site_value": "0.0μg",
+          "repo_value": "6"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "小麦粉(标准粉)",
+          "repo_foodCode": "011206",
+          "site_value": "",
+          "repo_value": "0"
+        },
+        {
+          "site_name": "小麦粉(富强粉，特一粉)",
+          "repo_foodCode": "011202",
+          "site_value": "",
+          "repo_value": "0"
+        },
+        {
+          "site_name": "挂面(标准粉)",
+          "repo_foodCode": "011302",
+          "site_value": "",
+          "repo_value": "—"
+        }
+      ]
+    },
+    "α-TE": {
+      "numeric": [
+        {
+          "site_name": "樱桃番茄[小西红柿]",
+          "repo_foodCode": "043120",
+          "site_value": "0.73mg",
+          "repo_value": "0.98"
+        },
+        {
+          "site_name": "甜椒[灯笼椒、柿子椒]",
+          "repo_foodCode": "043124",
+          "site_value": "0.40mg",
+          "repo_value": "0.41"
+        },
+        {
+          "site_name": "南瓜(栗面)",
+          "repo_foodCode": "043227",
+          "site_value": "1.90mg",
+          "repo_value": "1.92"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "小麦粉(标准粉)",
+          "repo_foodCode": "011206",
+          "site_value": "—",
+          "repo_value": "0.32"
+        },
+        {
+          "site_name": "小麦粉(富强粉，特一粉)",
+          "repo_foodCode": "011202",
+          "site_value": "—",
+          "repo_value": "0.73"
+        },
+        {
+          "site_name": "挂面(标准粉)",
+          "repo_foodCode": "011302",
+          "site_value": "—",
+          "repo_value": "1.11"
+        }
+      ]
+    },
+    "硫胺素(Thiamin)": {
+      "numeric": [
+        {
+          "site_name": "小麦粉(标准粉)",
+          "repo_foodCode": "011206",
+          "site_value": "0.28mg",
+          "repo_value": "0.46"
+        },
+        {
+          "site_name": "挂面(富强粉)",
+          "repo_foodCode": "011313",
+          "site_value": "0.20mg",
+          "repo_value": "0.13"
+        },
+        {
+          "site_name": "面条(富强粉，切面)",
+          "repo_foodCode": "011316",
+          "site_value": "0.18mg",
+          "repo_value": "0.07"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "花卷",
+          "repo_foodCode": "011401",
+          "site_value": "",
+          "repo_value": "Tr"
+        },
+        {
+          "site_name": "烧饼(加糖)",
+          "repo_foodCode": "011407",
+          "site_value": "",
+          "repo_value": "Tr"
+        },
+        {
+          "site_name": "粳米粥",
+          "repo_foodCode": "012404",
+          "site_value": "",
+          "repo_value": "Tr"
+        }
+      ]
+    },
+    "核黄素(Riboflavin)": {
+      "numeric": [
+        {
+          "site_name": "小麦粉(标准粉)",
+          "repo_foodCode": "011206",
+          "site_value": "0.08mg",
+          "repo_value": "0.05"
+        },
+        {
+          "site_name": "面条(富强粉，切面)",
+          "repo_foodCode": "011316",
+          "site_value": "0.04mg",
+          "repo_value": "0.02"
+        },
+        {
+          "site_name": "玉米面(黄)",
+          "repo_foodCode": "013109",
+          "site_value": "0.09mg",
+          "repo_value": "0.04"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "空锅饼",
+          "repo_foodCode": "011402",
+          "site_value": "",
+          "repo_value": "Tr"
+        },
+        {
+          "site_name": "籼米粉(干，细)",
+          "repo_foodCode": "012406",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "玉米笋(罐头)",
+          "repo_foodCode": "013201",
+          "site_value": "",
+          "repo_value": "—"
+        }
+      ]
+    },
+    "烟酸(Niacin)": {
+      "numeric": [
+        {
+          "site_name": "小麦粉(标准粉)",
+          "repo_foodCode": "011206",
+          "site_value": "2.00mg",
+          "repo_value": "1.91"
+        },
+        {
+          "site_name": "挂面(富强粉)",
+          "repo_foodCode": "011313",
+          "site_value": "2.40mg",
+          "repo_value": "1.26"
+        },
+        {
+          "site_name": "面条(富强粉，切面)",
+          "repo_foodCode": "011316",
+          "site_value": "2.20mg",
+          "repo_value": "1.10"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "烙饼(标准粉)",
+          "repo_foodCode": "011403",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "馒头(标准粉)",
+          "repo_foodCode": "011405",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "馒头(富强粉)",
+          "repo_foodCode": "011411",
+          "site_value": "",
+          "repo_value": "0.79"
+        }
+      ]
+    },
+    "维生素C(Vitamin C)": {
+      "numeric": [
+        {
+          "site_name": "青萝卜",
+          "repo_foodCode": "041113",
+          "site_value": "14.0mg",
+          "repo_value": "7.0"
+        },
+        {
+          "site_name": "豇豆",
+          "repo_foodCode": "042119",
+          "site_value": "19.0mg",
+          "repo_value": "13.0"
+        },
+        {
+          "site_name": "绿豆芽",
+          "repo_foodCode": "042206",
+          "site_value": "6.0mg",
+          "repo_value": "4.0"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "小麦粉(标准粉)",
+          "repo_foodCode": "011206",
+          "site_value": "",
+          "repo_value": "0"
+        },
+        {
+          "site_name": "小麦粉(富强粉，特一粉)",
+          "repo_foodCode": "011202",
+          "site_value": "",
+          "repo_value": "0"
+        },
+        {
+          "site_name": "挂面(标准粉)",
+          "repo_foodCode": "011302",
+          "site_value": "",
+          "repo_value": "0"
+        }
+      ]
+    },
+    "磷(P)": {
+      "numeric": [
+        {
+          "site_name": "小麦粉(标准粉)",
+          "repo_foodCode": "011206",
+          "site_value": "188mg",
+          "repo_value": "167"
+        },
+        {
+          "site_name": "馒头(富强粉)",
+          "repo_foodCode": "011411",
+          "site_value": "78mg",
+          "repo_value": "43"
+        },
+        {
+          "site_name": "莜麦面",
+          "repo_foodCode": "019011",
+          "site_value": "35mg",
+          "repo_value": "259"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "黄米",
+          "repo_foodCode": "015202",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "芸豆(干，白)",
+          "repo_foodCode": "034103",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "水萝卜[脆萝卜]",
+          "repo_foodCode": "041108",
+          "site_value": "",
+          "repo_value": "—"
+        }
+      ]
+    },
+    "铁(Fe)": {
+      "numeric": [
+        {
+          "site_name": "小麦粉(标准粉)",
+          "repo_foodCode": "011206",
+          "site_value": "3.5mg",
+          "repo_value": "0.6"
+        },
+        {
+          "site_name": "挂面(富强粉)",
+          "repo_foodCode": "011313",
+          "site_value": "3.2mg",
+          "repo_value": "1.0"
+        },
+        {
+          "site_name": "面条(富强粉，切面)",
+          "repo_foodCode": "011316",
+          "site_value": "2.0mg",
+          "repo_value": "0.4"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "黄米",
+          "repo_foodCode": "015202",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "芸豆(干，白)",
+          "repo_foodCode": "034103",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "水萝卜[脆萝卜]",
+          "repo_foodCode": "041108",
+          "site_value": "",
+          "repo_value": "—"
+        }
+      ]
+    },
+    "锌(Zn)": {
+      "numeric": [
+        {
+          "site_name": "小麦粉(标准粉)",
+          "repo_foodCode": "011206",
+          "site_value": "1.64mg",
+          "repo_value": "0.20"
+        },
+        {
+          "site_name": "挂面(富强粉)",
+          "repo_foodCode": "011313",
+          "site_value": "0.74mg",
+          "repo_value": "0.08"
+        },
+        {
+          "site_name": "面条(富强粉，切面)",
+          "repo_foodCode": "011316",
+          "site_value": "0.83mg",
+          "repo_value": "0.12"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "花卷",
+          "repo_foodCode": "011401",
+          "site_value": "",
+          "repo_value": "Tr"
+        },
+        {
+          "site_name": "木薯",
+          "repo_foodCode": "021301",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "芸豆(干，白)",
+          "repo_foodCode": "034103",
+          "site_value": "",
+          "repo_value": "—"
+        }
+      ]
+    },
+    "硒(Se)": {
+      "numeric": [
+        {
+          "site_name": "小麦粉(标准粉)",
+          "repo_foodCode": "011206",
+          "site_value": "5.40μg",
+          "repo_value": "7.42"
+        },
+        {
+          "site_name": "小麦粉(富强粉，特一粉)",
+          "repo_foodCode": "011202",
+          "site_value": "6.90μg",
+          "repo_value": "6.88"
+        },
+        {
+          "site_name": "挂面(富强粉)",
+          "repo_foodCode": "011313",
+          "site_value": "11.10μg",
+          "repo_value": "3.46"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "黄米",
+          "repo_foodCode": "015202",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "木薯",
+          "repo_foodCode": "021301",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "豆腐脑[老豆腐]",
+          "repo_foodCode": "031305",
+          "site_value": "",
+          "repo_value": "Tr"
+        }
+      ]
+    },
+    "铜(Cu)": {
+      "numeric": [
+        {
+          "site_name": "小麦粉(标准粉)",
+          "repo_foodCode": "011206",
+          "site_value": "0.42mg",
+          "repo_value": "0.06"
+        },
+        {
+          "site_name": "挂面(富强粉)",
+          "repo_foodCode": "011313",
+          "site_value": "0.40mg",
+          "repo_value": "0.04"
+        },
+        {
+          "site_name": "面条(富强粉，切面)",
+          "repo_foodCode": "011316",
+          "site_value": "0.14mg",
+          "repo_value": "0.02"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "木薯",
+          "repo_foodCode": "021301",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "芸豆(干，白)",
+          "repo_foodCode": "034103",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "荆豆(干)",
+          "repo_foodCode": "039901",
+          "site_value": "",
+          "repo_value": "—"
+        }
+      ]
+    },
+    "锰(Mn)": {
+      "numeric": [
+        {
+          "site_name": "小麦粉(标准粉)",
+          "repo_foodCode": "011206",
+          "site_value": "1.56mg",
+          "repo_value": "0.10"
+        },
+        {
+          "site_name": "挂面(富强粉)",
+          "repo_foodCode": "011313",
+          "site_value": "0.68mg",
+          "repo_value": "0.05"
+        },
+        {
+          "site_name": "面条(富强粉，切面)",
+          "repo_foodCode": "011316",
+          "site_value": "0.56mg",
+          "repo_value": "0.04"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "花卷",
+          "repo_foodCode": "011401",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "烧饼(加糖)",
+          "repo_foodCode": "011407",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "木薯",
+          "repo_foodCode": "021301",
+          "site_value": "",
+          "repo_value": "—"
+        }
+      ]
+    },
+    "灰分(Ash)": {
+      "numeric": [
+        {
+          "site_name": "挂面(富强粉)",
+          "repo_foodCode": "011313",
+          "site_value": "1.1g",
+          "repo_value": "0.6"
+        },
+        {
+          "site_name": "面条(富强粉，切面)",
+          "repo_foodCode": "011316",
+          "site_value": "0.5g",
+          "repo_value": "1.0"
+        },
+        {
+          "site_name": "馒头(富强粉)",
+          "repo_foodCode": "011411",
+          "site_value": "1.1g",
+          "repo_value": "0.4"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "艾蒿",
+          "repo_foodCode": "048001",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "白花菜",
+          "repo_foodCode": "048002",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "白花桔梗",
+          "repo_foodCode": "048003",
+          "site_value": "",
+          "repo_value": "—"
+        }
+      ]
+    },
+    "钠(Na)": {
+      "numeric": [
+        {
+          "site_name": "面条(富强粉，切面)",
+          "repo_foodCode": "011316",
+          "site_value": "1.5mg",
+          "repo_value": "11.5"
+        },
+        {
+          "site_name": "莜麦面",
+          "repo_foodCode": "019011",
+          "site_value": "2.2mg",
+          "repo_value": "1.8"
+        },
+        {
+          "site_name": "豆浆",
+          "repo_foodCode": "031405",
+          "site_value": "3.0mg",
+          "repo_value": "3.7"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "大麦[元麦]",
+          "repo_foodCode": "014101",
+          "site_value": "",
+          "repo_value": "Tr"
+        },
+        {
+          "site_name": "豆腐花[豆腐粉]",
+          "repo_foodCode": "031202",
+          "site_value": "",
+          "repo_value": "Tr"
+        },
+        {
+          "site_name": "芸豆(干，白)",
+          "repo_foodCode": "034103",
+          "site_value": "",
+          "repo_value": "—"
+        }
+      ]
+    },
+    "钙(Ca)": {
+      "numeric": [
+        {
+          "site_name": "莜麦面",
+          "repo_foodCode": "019011",
+          "site_value": "27mg",
+          "repo_value": "40"
+        },
+        {
+          "site_name": "豆浆",
+          "repo_foodCode": "031405",
+          "site_value": "10mg",
+          "repo_value": "5"
+        },
+        {
+          "site_name": "豆腐皮",
+          "repo_foodCode": "031527",
+          "site_value": "116mg",
+          "repo_value": "239"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "籼米粉(干，细)",
+          "repo_foodCode": "012406",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "玉米(鲜)",
+          "repo_foodCode": "013101",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "黄米",
+          "repo_foodCode": "015202",
+          "site_value": "",
+          "repo_value": "—"
+        }
+      ]
+    },
+    "镁(Mg)": {
+      "numeric": [
+        {
+          "site_name": "莜麦面",
+          "repo_foodCode": "019011",
+          "site_value": "146mg",
+          "repo_value": "62"
+        },
+        {
+          "site_name": "豆浆",
+          "repo_foodCode": "031405",
+          "site_value": "9mg",
+          "repo_value": "15"
+        },
+        {
+          "site_name": "豆腐皮",
+          "repo_foodCode": "031527",
+          "site_value": "111mg",
+          "repo_value": "179"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "玉米笋(罐头)",
+          "repo_foodCode": "013201",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "黄米",
+          "repo_foodCode": "015202",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "芸豆(干，白)",
+          "repo_foodCode": "034103",
+          "site_value": "",
+          "repo_value": "—"
+        }
+      ]
+    },
+    "钾(K)": {
+      "numeric": [
+        {
+          "site_name": "莜麦面",
+          "repo_foodCode": "019011",
+          "site_value": "319mg",
+          "repo_value": "255"
+        },
+        {
+          "site_name": "豆浆",
+          "repo_foodCode": "031405",
+          "site_value": "48mg",
+          "repo_value": "117"
+        },
+        {
+          "site_name": "豆腐皮",
+          "repo_foodCode": "031527",
+          "site_value": "536mg",
+          "repo_value": "877"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "黄米",
+          "repo_foodCode": "015202",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "芸豆(干，白)",
+          "repo_foodCode": "034103",
+          "site_value": "",
+          "repo_value": "—"
+        },
+        {
+          "site_name": "荆豆(干)",
+          "repo_foodCode": "039901",
+          "site_value": "",
+          "repo_value": "—"
+        }
+      ]
+    },
+    "食部(Edible)": {
+      "numeric": [
+        {
+          "site_name": "豌豆苗",
+          "repo_foodCode": "042208",
+          "site_value": "86%",
+          "repo_value": "100"
+        },
+        {
+          "site_name": "油菜",
+          "repo_foodCode": "045125",
+          "site_value": "87%",
+          "repo_value": "96"
+        },
+        {
+          "site_name": "汤菜(鲜)",
+          "repo_foodCode": "048050",
+          "site_value": "86%",
+          "repo_value": "100"
+        }
+      ],
+      "other": [
+        {
+          "site_name": "牛至",
+          "repo_foodCode": "048034",
+          "site_value": "",
+          "repo_value": "100"
+        },
+        {
+          "site_name": "牛蒡叶(鲜)",
+          "repo_foodCode": "048035",
+          "site_value": "",
+          "repo_value": "100"
+        },
+        {
+          "site_name": "苣荬菜(尖叶)[取荬菜，苦麻子]",
+          "repo_foodCode": "048070",
+          "site_value": "",
+          "repo_value": "100"
+        }
+      ]
+    }
+  }
+}

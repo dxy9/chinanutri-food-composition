@@ -1,0 +1,42 @@
+﻿relation,site_field,site_field_cn,site_field_en,site_unit,repo_field,repo_label,repo_unit,note
+common,食部(Edible),食部,Edible,%,edible,食部,%,
+common,水分(Water),水分,Water,g,water,水分,g,
+common,能量(Energy),能量,Energy,kJ,energyKJ,能量,kJ,
+common,蛋白质(Protein),蛋白质,Protein,g,protein,蛋白质,g,
+common,脂肪(Fat),脂肪,Fat,g,fat,脂肪,g,
+common,胆固醇(Cholesterol),胆固醇,Cholesterol,mg,cholesterol,胆固醇,mg,
+common,灰分(Ash),灰分,Ash,g,ash,灰分,g,
+common,碳水化合物(CHO),碳水化合物,CHO,g,CHO,碳水化合物,g,
+common,总膳食纤维(Dietary fiber),总膳食纤维,Dietary fiber,g,dietaryFiber,膳食纤维,g,官网为总膳食纤维，仓库字段名为 dietaryFiber
+common,胡萝卜素(Carotene),胡萝卜素,Carotene,μg,carotene,胡萝卜素,μg,
+common,维生素A(Vitamin),维生素A,Vitamin,μg,vitaminA,维生素A,μg,
+common,α-TE,α-TE,,mg,vitaminETotal,维生素E总量,mg,官网 α-TE 对应仓库 vitaminETotal
+common,硫胺素(Thiamin),硫胺素,Thiamin,mg,thiamin,硫胺素,mg,
+common,核黄素(Riboflavin),核黄素,Riboflavin,mg,riboflavin,核黄素,mg,
+common,烟酸(Niacin),烟酸,Niacin,mg,niacin,烟酸,mg,
+common,维生素C(Vitamin C),维生素C,Vitamin C,mg,vitaminC,维生素C,mg,
+common,钙(Ca),钙,Ca,mg,Ca,钙,mg,
+common,磷(P),磷,P,mg,P,磷,mg,
+common,钾(K),钾,K,mg,K,钾,mg,
+common,钠(Na),钠,Na,mg,Na,钠,mg,
+common,镁(Mg),镁,Mg,mg,Mg,镁,mg,
+common,铁(Fe),铁,Fe,mg,Fe,铁,mg,
+common,锌(Zn),锌,Zn,mg,Zn,锌,mg,
+common,硒(Se),硒,Se,μg,Se,硒,μg,
+common,铜(Cu),铜,Cu,mg,Cu,铜,mg,
+common,锰(Mn),锰,Mn,mg,Mn,锰,mg,
+site_only,碘(I),碘,I,μg,,,,仓库 fixed_en 没有该字段
+site_only,饱和脂肪酸(SFA),饱和脂肪酸,SFA,%,,,,仓库 fixed_en 没有该字段
+site_only,单不饱和脂肪酸(MUFA),单不饱和脂肪酸,MUFA,%,,,,仓库 fixed_en 没有该字段
+site_only,多不饱和脂肪酸(PUFA),多不饱和脂肪酸,PUFA,%,,,,仓库 fixed_en 没有该字段
+site_only,合计(Total),合计,Total,%,,,,仓库 fixed_en 没有该字段
+repo_only,,,,,energyKCal,能量,kcal,官网没有该字段
+repo_only,,,,,retinol,视黄醇,μg,官网没有该字段
+repo_only,,,,,vitaminE1,维生素E α-生育酚,mg,官网没有该字段
+repo_only,,,,,vitaminE2,维生素E β+γ-生育酚,mg,官网没有该字段
+repo_only,,,,,vitaminE3,维生素E δ-生育酚,mg,官网没有该字段
+metadata,,,,,category,分类,,标识/分类字段，不参与数值对比
+metadata,,,,,foodCode,食物编码,,标识/分类字段，不参与数值对比
+metadata,,,,,foodName,食物名称,,标识/分类字段，不参与数值对比
+metadata,,,,,englishName,英文名称,,标识/分类字段，不参与数值对比
+metadata,,,,,remark,备注,,标识/分类字段，不参与数值对比

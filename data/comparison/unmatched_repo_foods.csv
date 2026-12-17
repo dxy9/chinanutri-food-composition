@@ -1,0 +1,1070 @@
+﻿foodCode,foodName,englishName,category
+109007,蛋白粉（益力健乳铁乳清蛋白粉）,,乳类及其制品-其他
+109008,牛初乳奶片（纽瑞滋牛初乳咀嚼奶片）,,乳类及其制品-其他
+109009,奶渣,,乳类及其制品-其他
+105001,奶油,Cream,乳类及其制品-奶油
+105002,奶油（焦克）,Cream,乳类及其制品-奶油
+105003,奶油（食品工业）,"Cream, for food industry use",乳类及其制品-奶油
+105005,黄油渣,"Butter residue, milk solids",乳类及其制品-奶油
+105006,白脱（食品工业）［牛油、黄油］,"Butter, for food industry use",乳类及其制品-奶油
+105008,奶油,,乳类及其制品-奶油
+105010,酥油茶（原味）,,乳类及其制品-奶油
+102101,全脂奶粉（多维奶粉）,Whole milk powder，fortified with vitamin,乳类及其制品-奶粉
+102101x,全脂奶粉（代表值）,,乳类及其制品-奶粉
+102103,全脂奶粉,Whole milk powder,乳类及其制品-奶粉
+102104,全脂奶粉（速溶）,Whole milk powder，instant,乳类及其制品-奶粉
+102125,全脂奶粉（红星速溶加锌奶粉）,,乳类及其制品-奶粉
+102126,全脂奶粉（欧世蒙牛多维高钙高铁奶粉）,,乳类及其制品-奶粉
+102127,全脂奶粉（雪花钙加锌调制奶粉）,,乳类及其制品-奶粉
+102128,全脂奶粉（雪花高钙多维调制奶粉）,,乳类及其制品-奶粉
+102130x,全脂甜奶粉（代表值）,,乳类及其制品-奶粉
+102131,全脂甜奶粉,,乳类及其制品-奶粉
+102133,全脂甜奶粉（飞鹤全脂甜乳粉）,,乳类及其制品-奶粉
+102134,全脂甜奶粉（红星速溶全脂甜奶粉）,,乳类及其制品-奶粉
+102135,全脂甜奶粉（三元燕山牌全脂甜奶粉）,,乳类及其制品-奶粉
+102150x,低脂奶粉（代表值，高钙高铁）,,乳类及其制品-奶粉
+102153,低脂奶粉（高钙高铁，可淇牌）,,乳类及其制品-奶粉
+102201,全脂奶粉（全脂羊乳粉）,Goat whole milk powder,乳类及其制品-奶粉
+102211,驴奶粉（花麒牌，西域龙驴奶粉）,,乳类及其制品-奶粉
+102212,驴奶粉（金驴龙奶）,,乳类及其制品-奶粉
+102213,驴奶粉（源西域牌，冻干特质）,,乳类及其制品-奶粉
+102221,驼奶粉（花麒牌，西域龙驼奶粉）,,乳类及其制品-奶粉
+102222,驼奶粉（天山牧歌牌）,,乳类及其制品-奶粉
+102223,驼奶粉（旺源牌，全脂驼乳粉）,,乳类及其制品-奶粉
+102301x,儿童配方奶粉（代表值）,,乳类及其制品-奶粉
+102302,儿童配方奶粉（安儿健A+，美赞臣）,,乳类及其制品-奶粉
+102303,儿童配方奶粉（适体健，美赞臣）,,乳类及其制品-奶粉
+102304,儿童配方奶粉（惠氏）,,乳类及其制品-奶粉
+102305,儿童配方奶粉（可淇牌）,,乳类及其制品-奶粉
+102306,儿童配方奶粉（完达山牌）,,乳类及其制品-奶粉
+102307,儿童配方奶粉（贝因美特选幼童配方奶粉4阶段）,,乳类及其制品-奶粉
+102308,儿童配方奶粉（多美滋优阶儿童配方奶粉）,,乳类及其制品-奶粉
+102309,儿童配方奶粉（惠氏金装学儿乐学龄前儿童配方奶粉）,,乳类及其制品-奶粉
+102310,儿童配方奶粉（美素佳儿GOLD金装儿童配方奶粉）,,乳类及其制品-奶粉
+102311,儿童配方奶粉（美赞臣安儿健儿童配方奶粉）,,乳类及其制品-奶粉
+102312,儿童配方奶粉（明治珍爱童儿童配方奶粉）,,乳类及其制品-奶粉
+102313,儿童配方奶粉（欧世蒙牛金装佳智学龄前儿童特殊配方奶粉4阶段）,,乳类及其制品-奶粉
+102314,儿童配方奶粉（雀巢能恩全进口奶源儿童配方奶粉4）,,乳类及其制品-奶粉
+102315,儿童配方奶粉（三元爱益儿童成长配方奶粉）,,乳类及其制品-奶粉
+102316,儿童配方奶粉（完达山4段儿童奶粉）,,乳类及其制品-奶粉
+102317,儿童配方奶粉（完达山金装元乳4段儿童奶粉）,,乳类及其制品-奶粉
+102318,儿童配方奶粉（雪花学生特殊配方奶粉）,,乳类及其制品-奶粉
+102319,儿童配方奶粉（雪花学生营养奶粉）,,乳类及其制品-奶粉
+102320,儿童配方奶粉（雅培金装喜康宝儿童配方奶粉）,,乳类及其制品-奶粉
+102321,儿童配方奶粉（雅士利儿童奶粉）,,乳类及其制品-奶粉
+102322,儿童配方奶粉（伊利儿童配方奶粉）,,乳类及其制品-奶粉
+102323,儿童配方奶粉（伊利金领冠儿童配方奶粉）,,乳类及其制品-奶粉
+102324,儿童配方奶粉（伊利金装儿童配方奶粉）,,乳类及其制品-奶粉
+102325,儿童配方奶粉（伊利学生营养奶粉）,,乳类及其制品-奶粉
+102501x,孕产妇配方奶粉（代表值）,,乳类及其制品-奶粉
+102502,孕产妇配方奶粉（惠氏）,,乳类及其制品-奶粉
+102503,孕产妇配方奶粉（美赞臣）,,乳类及其制品-奶粉
+102504,孕产妇配方奶粉（贝因美冠军宝贝孕妈咪配方奶粉）,,乳类及其制品-奶粉
+102505,孕产妇配方奶粉（贝因美金装爱+孕妈咪配方奶粉）,,乳类及其制品-奶粉
+102506,孕产妇配方奶粉（贝因美金装爱+准妈咪配方奶粉）,,乳类及其制品-奶粉
+102507,孕产妇配方奶粉（多美滋优阶妈妈孕产妇配方奶粉）,,乳类及其制品-奶粉
+102508,孕产妇配方奶粉（飞帆孕产妇配方乳粉）,,乳类及其制品-奶粉
+102509,孕产妇配方奶粉（合生元金装妈妈配方奶粉）,,乳类及其制品-奶粉
+102510,孕产妇配方奶粉（亨氏超金妈妈孕产妇配方奶粉）,,乳类及其制品-奶粉
+102511,孕产妇配方奶粉（惠氏爱儿乐妈妈孕产妇配方奶粉）,,乳类及其制品-奶粉
+102512,孕产妇配方奶粉（美素佳儿GOLD金装妈妈孕产妇配方奶粉）,,乳类及其制品-奶粉
+102513,孕产妇配方奶粉（美赞臣安婴妈妈孕产妇配方奶粉）,,乳类及其制品-奶粉
+102514,孕产妇配方奶粉（雀巢妈妈孕产妇奶粉）,,乳类及其制品-奶粉
+102515,孕产妇配方奶粉（雀巢妈妈孕产妇营养配方奶粉）,,乳类及其制品-奶粉
+102516,孕产妇配方奶粉（三元爱力优妈妈配方奶粉）,,乳类及其制品-奶粉
+102517,孕产妇配方奶粉（圣元优博妈咪孕产妇配方奶粉）,,乳类及其制品-奶粉
+102518,孕产妇配方奶粉（完达山妈咪配方奶粉）,,乳类及其制品-奶粉
+102519,孕产妇配方奶粉（雅培妈妈喜康素金装孕产妇配方奶粉）,,乳类及其制品-奶粉
+102520,孕产妇配方奶粉（雅士利能慧金装孕产妇奶粉）,,乳类及其制品-奶粉
+102521,孕产妇配方奶粉（伊利金领冠妈妈配方奶粉）,,乳类及其制品-奶粉
+102522,孕产妇配方奶粉（伊利孕妇奶粉）,,乳类及其制品-奶粉
+102523,孕产妇配方羊奶粉（美可高特孕产妇配方羊奶粉）,,乳类及其制品-奶粉
+102801x,中老年配方奶粉（代表值）,,乳类及其制品-奶粉
+102802,中老年配方奶粉（可淇牌）,,乳类及其制品-奶粉
+102803,中老年配方奶粉（雀巢）,,乳类及其制品-奶粉
+102804,中老年配方奶粉（森永牌）,,乳类及其制品-奶粉
+102805,中老年配方奶粉（三元爱益中老年配方奶粉）,,乳类及其制品-奶粉
+102806,中老年配方奶粉（雪花中老年特殊配方奶粉）,,乳类及其制品-奶粉
+102807,中老年营养奶粉（雪花中老年营养奶粉）,,乳类及其制品-奶粉
+104002,奶豆腐（脱脂）,Milk curd， skimmed,乳类及其制品-奶酪
+104004,奶疙瘩［奶酪干，干酸奶］,Cheese， milk lump， sour， dried,乳类及其制品-奶酪
+104005,乳酪（契达干酪，普通）,Cheese， Cheddar， ordinary,乳类及其制品-奶酪
+104006,乳酪（契达干酪，脱脂）,Cheese， Cheddar， reduced fat,乳类及其制品-奶酪
+104007,曲拉,"Qula, Cheddar， homemade, crude product",乳类及其制品-奶酪
+104008,乳酪（全脂软酪）,Full fat soft cheese,乳类及其制品-奶酪
+104009,酸酪蛋,Cottage cheese,乳类及其制品-奶酪
+104011,乳酪（中脂软酪）,Medium fat soft cheese,乳类及其制品-奶酪
+104016,奶酪（爱氏晨曦牌，儿童奶酪条）,,乳类及其制品-奶酪
+104017,奶酪（百嘉儿童干酪条）,,乳类及其制品-奶酪
+104018,奶酪（多美鲜牌，欧洲奶油奶酪）,,乳类及其制品-奶酪
+104019,奶酪（天润牌，无限欢酪）,,乳类及其制品-奶酪
+104020,酸奶疙瘩（干，农户家）,,乳类及其制品-奶酪
+104021,酸奶疙瘩（干，市售）,,乳类及其制品-奶酪
+104022,酸奶疙瘩（干，市售，加盐）,,乳类及其制品-奶酪
+104023,酸奶疙瘩（瑞缘牌，中脂特硬质干酪）,,乳类及其制品-奶酪
+104024,酸奶疙瘩（新鲜）,,乳类及其制品-奶酪
+101101x,纯牛奶（代表值，全脂）,Milk，pasteurized,乳类及其制品-液态乳
+101102,纯牛奶（全脂，美国牛）,Milk，full fat，American breed,乳类及其制品-液态乳
+101104,纯牛奶（全脂，德国牛）,Milk，full fat，German breed,乳类及其制品-液态乳
+101105,纯牛奶（全脂，光明牌）,,乳类及其制品-液态乳
+101106,纯牛奶（全脂，乐百氏牌）,,乳类及其制品-液态乳
+101107,纯牛奶（全脂，帕玛拉特牌）,,乳类及其制品-液态乳
+101108,纯牛奶（全脂，三元牌）,,乳类及其制品-液态乳
+101109,纯牛奶（全脂，完达山牌）,,乳类及其制品-液态乳
+101110,纯牛奶（全脂，龙丹牌）,,乳类及其制品-液态乳
+101111,纯牛奶（全脂，蒙牛牌）,,乳类及其制品-液态乳
+101112,纯牛奶（全脂，新南洋牌）,,乳类及其制品-液态乳
+101113,纯牛奶（全脂，帕玛拉特）,,乳类及其制品-液态乳
+101114,纯牛奶（全脂，伊利牌）,,乳类及其制品-液态乳
+101122,纯牛奶（全脂，爱尔兰金凯利全脂牛奶）,,乳类及其制品-液态乳
+101123,纯牛奶（全脂，澳大利亚澳田纯牛奶）,,乳类及其制品-液态乳
+101124,纯牛奶（全脂，比利时纯牧牛奶）,,乳类及其制品-液态乳
+101125,纯牛奶（全脂，波兰美波全脂纯牛奶）,,乳类及其制品-液态乳
+101126,纯牛奶（全脂，丹麦爱氏晨曦有机全脂牛奶）,,乳类及其制品-液态乳
+101127,纯牛奶（全脂，德国爱氏晨曦纯牛奶）,,乳类及其制品-液态乳
+101128,纯牛奶（全脂，德国甘蒂牧场纯牛奶）,,乳类及其制品-液态乳
+101129,纯牛奶（全脂，法国得乐思全脂牛奶）,,乳类及其制品-液态乳
+101130,纯牛奶（全脂，光明纯牛奶）,,乳类及其制品-液态乳
+101131,纯牛奶（全脂，光明优+高品质纯牛奶）,,乳类及其制品-液态乳
+101132,纯牛奶（全脂，广泽澳醇纯牛奶）,,乳类及其制品-液态乳
+101133,纯牛奶（全脂，花园牌）,,乳类及其制品-液态乳
+101134,纯牛奶（全脂，辉山纯牛奶）,,乳类及其制品-液态乳
+101135,纯牛奶（全脂，龙丹松花江牧场纯牛奶）,,乳类及其制品-液态乳
+101136,纯牛奶（全脂，麦趣尔牌）,,乳类及其制品-液态乳
+101137,纯牛奶（全脂，蒙牛纯牛奶）,,乳类及其制品-液态乳
+101138,纯牛奶（全脂，蒙牛特仑苏有机纯牛奶）,,乳类及其制品-液态乳
+101139,纯牛奶（全脂，明治醇壹高温杀菌乳）,,乳类及其制品-液态乳
+101140,纯牛奶（全脂，瑞士艾美全脂牛奶）,,乳类及其制品-液态乳
+101141,纯牛奶（全脂，圣牧有机纯牛奶）,,乳类及其制品-液态乳
+101142,纯牛奶（全脂，天润牌浓缩纯奶）,,乳类及其制品-液态乳
+101143,纯牛奶（全脂，完达山纯牛奶）,,乳类及其制品-液态乳
+101144,纯牛奶（全脂，西域春牌）,,乳类及其制品-液态乳
+101145,纯牛奶（全脂，夏进纯牛奶）,,乳类及其制品-液态乳
+101146,纯牛奶（全脂，现代牧业纯牛奶）,,乳类及其制品-液态乳
+101147,纯牛奶（全脂，新希望复原乳）,,乳类及其制品-液态乳
+101148,纯牛奶（全脂，新希望千岛湖牧场纯牛奶）,,乳类及其制品-液态乳
+101149,纯牛奶（全脂，伊利纯牛奶）,,乳类及其制品-液态乳
+101150,纯牛奶（全脂，伊利金典有机纯牛奶）,,乳类及其制品-液态乳
+101151,纯牛奶（全脂，意大利培兰全脂纯牛奶）,,乳类及其制品-液态乳
+101152,纯牛奶（低脂，帕玛拉特）,,乳类及其制品-液态乳
+101152x,纯牛奶（代表值，低脂）,,乳类及其制品-液态乳
+101153,纯牛奶（低脂，澳大利亚德运部分脱脂纯牛奶）,,乳类及其制品-液态乳
+101154,纯牛奶（低脂，德国艾德牧牌部分脱脂纯牛奶）,,乳类及其制品-液态乳
+101155,纯牛奶（低脂，蒙牛特仑苏低脂牛奶）,,乳类及其制品-液态乳
+101156,纯牛奶（低脂，明治醇壹低脂肪高温杀菌乳）,,乳类及其制品-液态乳
+101157,纯牛奶（低脂，新西兰安佳低脂牛奶）,,乳类及其制品-液态乳
+101158,纯牛奶（低脂，新西兰恒天然田园低脂牛奶）,,乳类及其制品-液态乳
+101159,纯牛奶（低脂，伊利金典低脂奶）,,乳类及其制品-液态乳
+101160,纯牛奶（低脂，意大利皮尔蒙特低脂牛奶）,,乳类及其制品-液态乳
+101161,纯牛奶（脱脂，帕玛拉特）,,乳类及其制品-液态乳
+101161x,纯牛奶（代表值，脱脂）,,乳类及其制品-液态乳
+101162,纯牛奶（脱脂，澳大利亚澳田脱脂牛奶）,,乳类及其制品-液态乳
+101163,纯牛奶（脱脂，丹麦爱氏晨曦脱脂纯牛奶）,,乳类及其制品-液态乳
+101164,纯牛奶（脱脂，德国甘蒂牧场脱脂牛奶）,,乳类及其制品-液态乳
+101165,纯牛奶（脱脂，新西兰安佳轻欣脱脂牛奶）,,乳类及其制品-液态乳
+101166,调制乳（全脂，强化VA，VD）,,乳类及其制品-液态乳
+101167,调制乳（全脂，草莓味，卡夫牌）,,乳类及其制品-液态乳
+101168,调制乳（全脂，巧克力味，卡夫牌）,,乳类及其制品-液态乳
+101169,调制乳（全脂，巧克力味，三元牌）,,乳类及其制品-液态乳
+101170,调制乳（全脂，学生奶）,,乳类及其制品-液态乳
+101171,调制乳（全脂，龙丹益醇核桃牛奶）,,乳类及其制品-液态乳
+101172,调制乳（全脂，蒙牛特仑苏醇纤牛奶）,,乳类及其制品-液态乳
+101173,调制乳（全脂，蒙牛珍养型零乳糖牛奶）,,乳类及其制品-液态乳
+101174,调制乳（全脂，完达山臻醇牛奶）,,乳类及其制品-液态乳
+101175,调制乳（全脂，旺仔复原乳牛奶）,,乳类及其制品-液态乳
+101176,调制乳（全脂，夏进炼乳牛奶）,,乳类及其制品-液态乳
+101177,调制乳（全脂，新西兰安佳原味进口儿童牛奶）,,乳类及其制品-液态乳
+101178,调制乳（全脂，新希望特浓牛奶）,,乳类及其制品-液态乳
+101179,调制乳（全脂，伊利舒化奶）,,乳类及其制品-液态乳
+101180,调制乳（全脂，伊利早餐奶麦香味）,,乳类及其制品-液态乳
+101181,调制乳（低脂，强化锌、钙，帕玛拉特）,,乳类及其制品-液态乳
+101182,调制乳（低脂，澳大利亚德运高钙低脂奶）,,乳类及其制品-液态乳
+101183,调制乳（低脂，伊利低脂型舒化奶）,,乳类及其制品-液态乳
+101184,调制乳（低脂，伊利高钙低脂奶）,,乳类及其制品-液态乳
+101185,调制乳（脱脂，部分复原乳，澳大利亚德运高钙脱脂奶）,,乳类及其制品-液态乳
+101186,调制乳（脱脂，伊利脱脂奶）,,乳类及其制品-液态乳
+101187,鲜牛奶（全脂，光明鲜牛奶）,,乳类及其制品-液态乳
+101187x,鲜牛奶（代表值，全脂）,,乳类及其制品-液态乳
+101188,鲜牛奶（全脂，辉山鲜博士鲜牛奶）,,乳类及其制品-液态乳
+101189,鲜牛奶（全脂，完达山鲜牛乳）,,乳类及其制品-液态乳
+101190,鲜牛奶（全脂，西域春牌全脂巴氏杀菌乳）,,乳类及其制品-液态乳
+101191,鲜牛奶（全脂，现代牧场鲜牛奶）,,乳类及其制品-液态乳
+101192,鲜牛奶（全脂，新希望千岛湖牧场鲜牛奶）,,乳类及其制品-液态乳
+101193,鲜牛奶（全脂，一鸣鲜牛奶）,,乳类及其制品-液态乳
+101201,羊乳,Goat milk,乳类及其制品-液态乳
+101301,人乳,Breast milk,乳类及其制品-液态乳
+101302,人乳（初乳，1～7天）,,乳类及其制品-液态乳
+101303,人乳（过渡乳，7～14天）,,乳类及其制品-液态乳
+101304,人乳（成熟乳）,,乳类及其制品-液态乳
+101401,鲜驴奶,,乳类及其制品-液态乳
+101402,鲜驴奶（冻）,,乳类及其制品-液态乳
+101403,鲜驴奶（花麒牌，冻）,,乳类及其制品-液态乳
+101501,鲜驼奶,,乳类及其制品-液态乳
+101502,鲜驼奶（冻）,,乳类及其制品-液态乳
+101503,驼奶（旺源牌，易拉罐）,,乳类及其制品-液态乳
+103001,酸奶,,乳类及其制品-酸奶
+103001x,酸奶（代表值，全脂）,"Yogurt, full fat",乳类及其制品-酸奶
+103002,酸奶（高蛋白）,"Yogurt, high protein",乳类及其制品-酸奶
+103004,酸奶（低脂）,"Yogurt, low-skimmed",乳类及其制品-酸奶
+103005,酸奶（果料）,"*Fruit* yogurt, whole milk, with fruits",乳类及其制品-酸奶
+103006,酸奶（橘味，脱脂）,"*Orange flavor* yogurt, skimmed",乳类及其制品-酸奶
+103009,酸奶（全脂，多美鲜全脂果粒，草莓果粒/覆盆子果粒、桃果粒/西番莲汁/菠萝果粒）,,乳类及其制品-酸奶
+103010,酸奶（全脂，盖瑞牌，全脂风味发酵乳）,,乳类及其制品-酸奶
+103011,酸奶（全脂，花园牌）,,乳类及其制品-酸奶
+103012,酸奶（全脂，佳丽牌，益家全脂风味发酵乳）,,乳类及其制品-酸奶
+103013,酸奶（全脂，天润牌浓缩酸奶，全脂风味发酵乳）,,乳类及其制品-酸奶
+103014,酸奶（全脂，西域春牌新疆老酸奶，凝固型）,,乳类及其制品-酸奶
+103015,酸奶（低脂，艾美牌，草莓、芒果、蓝莓、覆盆子、菠萝味低脂风味发酵乳）,,乳类及其制品-酸奶
+219014,蜂蛹［蜂胚、蜂仔］,,其他类-其他
+219015,蜂蛹（油蜂，干）,,其他类-其他
+219016,蜂蛹（大黄蜂）,,其他类-其他
+219022,牛蛙,,其他类-其他
+219028,鸡内金,,其他类-其他
+219029,乌梢蛇,,其他类-其他
+219030,团螵蛸,,其他类-其他
+219031,阿胶,,其他类-其他
+219032,珍珠,,其他类-其他
+219033,牛黄,,其他类-其他
+219034,马鹿胎（粉）,,其他类-其他
+219035,蛤蚧,,其他类-其他
+219036,燕窝,,其他类-其他
+219037,蜂胶液,,其他类-其他
+219038,蛤蟆油,,其他类-其他
+219039,龟甲,,其他类-其他
+219040,刺猬皮,,其他类-其他
+219041,蜂王浆,,其他类-其他
+219042,裙边（干）,,其他类-其他
+219043,鱼肚（干）,,其他类-其他
+219044,鱼唇（干）,,其他类-其他
+191001,牛油（板油）,Beef tallow,动物油脂类-动物油脂
+191002,牛油（炼）,Beef tallow，rendered,动物油脂类-动物油脂
+191003,鸭油（炼）,Duck fat，rendered,动物油脂类-动物油脂
+191004,羊油（板油）,Sheep fat，unrendered，leaf fat,动物油脂类-动物油脂
+191005,羊油（炼）,Sheep fat，rendered,动物油脂类-动物油脂
+191006,猪油（板油）,Lard（leaf lard），unrendered,动物油脂类-动物油脂
+071002,菠萝蜜,Jackfruit seed,坚果种子类-树坚果
+071005,毛核桃,"*Mockernut* hikory, wild",坚果种子类-树坚果
+071009,栗子（干）［板栗］,"Chestnut, in shell, dried",坚果种子类-树坚果
+071015,杏仁（大杏仁）,"Almond kernel, large",坚果种子类-树坚果
+071017,杏仁（原味）,Almond,坚果种子类-树坚果
+071018,杏仁（漂白后）,"Almond, bleached",坚果种子类-树坚果
+071019,杏仁（过油炸干）,"Almond, fried, whole",坚果种子类-树坚果
+071020,杏仁（烤干，不加盐）,"Almond, roasted, without salt",坚果种子类-树坚果
+071021,杏仁（烤干，加盐）,"Almond, roasted and salted, whole",坚果种子类-树坚果
+071027,栗子［板栗］,"Chestnut, in shell, raw, from Miyun, Beijing",坚果种子类-树坚果
+071028,栗子［板栗］,"Chestnut, in shell, raw, from Henan",坚果种子类-树坚果
+071029,栗子［板栗］,"Chestnut, in shell, raw, from Shandong",坚果种子类-树坚果
+071030,栗子［板栗］,"Chestnut, in shell, raw, from Qianxi, Hebei",坚果种子类-树坚果
+071031,栗子［板栗］,"Chestnut, in shell, raw, from Xingtai, Hebei",坚果种子类-树坚果
+071032,栗子仁（熟）,"Chestnut, roasted, shell removed",坚果种子类-树坚果
+071033,松子（熟）,"Pine nut, in shell, salted and roasted",坚果种子类-树坚果
+071034,杏仁（熟，带壳）,"Almond, in shell, salted and roasted",坚果种子类-树坚果
+071035,杏仁（熟，去壳）,"Almond, shell removed, salted and roasted, large",坚果种子类-树坚果
+071036,腰果（熟）,"Cashew nut, salted and roasted",坚果种子类-树坚果
+071037,榛子（熟）,"Hazelnut, in shell, roasted",坚果种子类-树坚果
+071038,榛子仁（熟）,"Hazelnut, without shell, salted and roasted",坚果种子类-树坚果
+071040,香榧（熟）,"Chinese torreya, in shell, salted and roasted",坚果种子类-树坚果
+072001,胡麻子,False sesame seeds,坚果种子类-种子
+072007,葵花子（炒，咸）,Sunflower seed，in shell，roasted,坚果种子类-种子
+072010,莲子（糖水罐头）,Lotus seed，in sugar syrup,坚果种子类-种子
+072014,西瓜子,Watermelon seed，processed，in shell，plum flavored,坚果种子类-种子
+072016,芝麻子（白）,Sesame seed，white,坚果种子类-种子
+072017,芝麻子（黑）,Sesame seed，black,坚果种子类-种子
+072019,芡实米（干）［鸡头米］,Gorgon euryale seed,坚果种子类-种子
+072023,葵花子（熟，奶油香）,Sunflower seed，in shell，salted and roasted，butter flavor,坚果种子类-种子
+072024,葵花子（熟，原味）,Sunflower seed，in shell，salted and roasted,坚果种子类-种子
+072025,南瓜子（熟）［白瓜子］,Pumpkin seed，in shell，salted and roasted,坚果种子类-种子
+072026,西瓜子（熟）［黑瓜子］,Watermelon seed，in shell，salted and roasted,坚果种子类-种子
+039201,眉豆（干）［饭豇豆］,"Cowpea, catjang, dried",干豆类及其制品-其他
+039203,豇豆（干，紫）,"Cowpea, purple, dried",干豆类及其制品-其他
+039204,豇豆（煮）,"Cowpea, boiled",干豆类及其制品-其他
+039302,豌豆（花）,"Carden pea, variegated",干豆类及其制品-其他
+039303,豌豆（煮）,"Pea, boiled",干豆类及其制品-其他
+039902,木豆（干）［扭豆，豆蓉］,"Cajan, dried",干豆类及其制品-其他
+031102,黑豆（干）［黑大豆］,Black soybean,干豆类及其制品-大豆
+031103,青豆（干）［青大豆］,Green soybean,干豆类及其制品-大豆
+031104,黄豆,Soybean，yellow,干豆类及其制品-大豆
+031206,豆奶粉（维维牌）,Soybean milk powder，WEIWEI，cow's milk and sugar added,干豆类及其制品-大豆
+031207,豆奶粉（多力牌）,Soybean milk powder，DUOLI，cow's milk powder，egg powder and sugar added，calcium fortified,干豆类及其制品-大豆
+031208,豆奶粉（大磨牌）,Soybean milk powder，DAMO，cow's milk added，calcium and iron fortified，unsweetened,干豆类及其制品-大豆
+031301x,豆腐（代表值）,Tofu，Soybean curd，semisoft,干豆类及其制品-大豆
+031306,豆腐（北豆腐）,Tofu，Soybean curd，semisoft，Northern style,干豆类及其制品-大豆
+031307,豆腐（南豆腐）,Tofu，Soybean curd，soft，Southern style,干豆类及其制品-大豆
+031404,酸豆奶,Sour soybean milk，fermented,干豆类及其制品-大豆
+031406,豆浆（甜）,Soybean milk ，sweetened,干豆类及其制品-大豆
+031502,豆腐丝（干）,Soybean curd sheet，thin strip，dried,干豆类及其制品-大豆
+031503,豆腐丝（油）,Soybean curd sheet，thin strip，deep fried,干豆类及其制品-大豆
+031504,豆腐卷,Soybean curd sheet，rolled,干豆类及其制品-大豆
+031508,枝竹,"*Soy bamboo* film, skimmed from soy milk, rolled",干豆类及其制品-大豆
+031510x,豆腐干（代表值）,"Soybean curd slab, semisoft",干豆类及其制品-大豆
+031511,豆腐干（菜干）,"Soybean curd slab, salted, semisoft",干豆类及其制品-大豆
+031512,豆腐干（臭干）,"Fermented soybean curd slab, semisoft, pungent",干豆类及其制品-大豆
+031513,豆腐干（酱油干）,"Soybean curd slab, with soy sauce, semisoft",干豆类及其制品-大豆
+031514,豆腐干（卤干）,"Soybean curd slab, cooked in soy sauce, semisoft",干豆类及其制品-大豆
+031515,豆腐干（蒲包干）,"Soybean curd slab, semisoft",干豆类及其制品-大豆
+031516,豆腐干（香干）,"Soybean curd slab, cooked with spices, semisoft",干豆类及其制品-大豆
+031517,豆腐干（小香干）,"Soybean curd slab, spiced, semisoft",干豆类及其制品-大豆
+031518,豆腐干（熏干）,"Soybean curd slab, smoked, semisoft",干豆类及其制品-大豆
+031519,豆肝尖,"Soybean curd pieces, cooked with spices, semisoft",干豆类及其制品-大豆
+031520,素大肠,"*Soy intestine*, rolled sheet, cooked with spices, semisoft",干豆类及其制品-大豆
+031521,素火腿,"*Soy ham*, rolled sheet, cooked with spices, semisoft",干豆类及其制品-大豆
+031523,素鸡丝卷,"*Soy chicken shreds*, thin strip of rolled sheet, with spices",干豆类及其制品-大豆
+031525,炸素虾,"*Soy shrimp*, spices, deep fried",干豆类及其制品-大豆
+031529,豆腐干,"Soybean curd slab, semisoft",干豆类及其制品-大豆
+032102,绿豆面,Mung bean flour,干豆类及其制品-绿豆
+032201,绿豆饼,Mung bean pancake,干豆类及其制品-绿豆
+035101,蚕豆（干）,Broad bean，dried,干豆类及其制品-蚕豆
+035104,马牙大豆（干）,Broad bean，*Maya*，dried,干豆类及其制品-蚕豆
+035105,脑豆（干）,Broad bean，*Naodou*，dried,干豆类及其制品-蚕豆
+035201,蚕豆（烤）,Broad bean，roasted,干豆类及其制品-蚕豆
+035202,蚕豆（炸）［开花豆］,Broad bean，deep fried,干豆类及其制品-蚕豆
+035203,蚕豆（煮）,Broad bean，immature seeds，cooked，boiled，drained，without salt,干豆类及其制品-蚕豆
+033101,赤小豆（干）［小豆，红小豆］,Red bean，dried,干豆类及其制品-赤豆
+033204,红豆沙（去皮）,Adzuki bean paste，skin removed，sweetened,干豆类及其制品-赤豆
+192001,菜籽油［青油］,Rapeseed oil,植物油-植物油
+192002,茶油,Tea-seed oil,植物油-植物油
+192003,大麻油［粟米油］,Sesame oil,植物油-植物油
+192005,红花油,safflower oil,植物油-植物油
+192006,胡麻油,Linseed oil,植物油-植物油
+192008,混合油（菜+棕）,Mixed oil，rapeseed and palm oil,植物油-植物油
+192009,葵花子油,Sunflower seed oil,植物油-植物油
+192010,辣椒油,*Chili oil*，fried with chili pepper,植物油-植物油
+192011,麻子籽,,植物油-植物油
+192012,麦胚油,Wheatgerm oil,植物油-植物油
+192013,棉籽油,Cottonseed oil,植物油-植物油
+192015,椰子油,Coconut oil,植物油-植物油
+192018,棕榈油,Palm oil,植物油-植物油
+192019,橄榄油,Olive oil,植物油-植物油
+061101x,苹果（代表值）,Apple,水果类及其制品-仁果类
+061102,伏苹果,Summer apple,水果类及其制品-仁果类
+061103,国光苹果,*Bright China* apple,水果类及其制品-仁果类
+061104,旱苹果,*Drought* apple,水果类及其制品-仁果类
+061105,红富士苹果,*Red Fuji* apple,水果类及其制品-仁果类
+061110,黄香蕉苹果,*Banana* apple，banana flavored，yellow,水果类及其制品-仁果类
+061111,黄元帅苹果,*Yellow Marshal* apple，yellow,水果类及其制品-仁果类
+061201x,梨（代表值）,Pear,水果类及其制品-仁果类
+061202,梨（巴梨）,*Ba* pear,水果类及其制品-仁果类
+061208,京白梨,Bretsehneider pear,水果类及其制品-仁果类
+061209,库尔勒香梨,*Kuerle* pear,水果类及其制品-仁果类
+061210,莱阳梨,*Laiyang* pear,水果类及其制品-仁果类
+061214,苹果梨,*Apple* pear,水果类及其制品-仁果类
+061220,香梨,*Fragrant* pear,水果类及其制品-仁果类
+061221,雪花梨,*Snowflower* pear,水果类及其制品-仁果类
+061223,鸭广梨,*Yaguang* pear,水果类及其制品-仁果类
+061224,鸭梨,*Duck* pear,水果类及其制品-仁果类
+061225,早酥梨,"*Crisp* pear, early crop",水果类及其制品-仁果类
+061226,紫酥梨,*Zisu* pear,水果类及其制品-仁果类
+061227,鳄梨,Avocado,水果类及其制品-仁果类
+061228,冬果梨（罐头）,"*Winter fruit* pear, canned",水果类及其制品-仁果类
+061902,海棠（罐头）,"Crabapple, canned",水果类及其制品-仁果类
+061904,吊蛋,"*Hanging egg* wild pear, brown-skinned",水果类及其制品-仁果类
+061905,面蛋,"Wild pear, *Miandan*, only juice is consumed",水果类及其制品-仁果类
+064202,福橘,*Fu* Tangerine,水果类及其制品-柑橘类
+064203,橘柑子［宽皮桂］,Satsuma orange,水果类及其制品-柑橘类
+064204,橘（金橘）［金枣］,Kumquat，oval,水果类及其制品-柑橘类
+064205,芦橘,*Lugan* tangerine,水果类及其制品-柑橘类
+064206,蜜橘,*Honey* tangerine,水果类及其制品-柑橘类
+064207,三湖红橘,*Three lakes* tangerine，red-skinned,水果类及其制品-柑橘类
+064208,橘（四川红橘）,*Sichuan* tangerine，rad-skinned,水果类及其制品-柑橘类
+064209,小叶橘,*Small leaf* tangerine,水果类及其制品-柑橘类
+064210,早橘,*Early* tangerine，early maturing,水果类及其制品-柑橘类
+064211,橘饼,Tangerine，preserved in sugar,水果类及其制品-柑橘类
+064303,葡萄柚［西柚］,Grapefruit，from Taiwan of China,水果类及其制品-柑橘类
+064304,葡萄柚［西柚］,Grapefruit，from Israel,水果类及其制品-柑橘类
+062101x,桃（代表值）,Peach,水果类及其制品-核果类
+062102,白粉桃,White peach,水果类及其制品-核果类
+062103,高山白桃,*Mountain* peach，white,水果类及其制品-核果类
+062104,旱久保桃,*Jiubao* peach，early maturing,水果类及其制品-核果类
+062106,金红桃,*Golden red* peach,水果类及其制品-核果类
+062110,庆丰桃,*Celebrate Harvest* peach,水果类及其制品-核果类
+062111,晚桃（黄）,Peach，yellow，late maturing,水果类及其制品-核果类
+062112,五月鲜桃,*May fresh* peach,水果类及其制品-核果类
+062113,早桃（黄）,Peach，yellow，early maturing,水果类及其制品-核果类
+062303,枣（干，大）,Date，large，dried,水果类及其制品-核果类
+062305,乐陵枣,Date，*Leling*，small,水果类及其制品-核果类
+062306,密云小枣,*Miyun* date，small,水果类及其制品-核果类
+062308,黑枣（有核）,Date，black，smoked,水果类及其制品-核果类
+062310,蜜枣［椰枣］,*Honey* date，deglet noor,水果类及其制品-核果类
+062313,小枣（干）,Date，dried,水果类及其制品-核果类
+062903,樱桃（野，白刺）,Downy cherry，wild，white prickle,水果类及其制品-核果类
+063101x,葡萄（代表值）,Grape,水果类及其制品-浆果类
+063106,紫葡萄,"Grape, purple",水果类及其制品-浆果类
+063201x,石榴（代表值）,"Pomegranate, pale green-skinned",水果类及其制品-浆果类
+063202,石榴（红粉皮）,"Pomegranate, pink-skinned",水果类及其制品-浆果类
+063203,石榴（玛瑙）,*Agate* pomegranate,水果类及其制品-浆果类
+063204,石榴（青皮）,"Pomegranate, pale green-skinned",水果类及其制品-浆果类
+063302,荷柿,*Lotus * persimmon,水果类及其制品-浆果类
+063303,磨盘柿,*Millstone* persimmon,水果类及其制品-浆果类
+063901x,桑葚（代表值）,Mulberry,水果类及其制品-浆果类
+063904,桑葚（干）,"Mulberry, dried",水果类及其制品-浆果类
+065008,桂圆肉,Longan flesh,水果类及其制品-热带亚热带水果
+065009,黄皮果,Wampee,水果类及其制品-热带亚热带水果
+065026,芒果（大头）,Mango，*Datou*,水果类及其制品-热带亚热带水果
+065028,酸木瓜,sour papaya,水果类及其制品-热带亚热带水果
+065029,蒲桃［香果、水石榴］,Rose apple,水果类及其制品-热带亚热带水果
+065030,山竹,Mangosteen,水果类及其制品-热带亚热带水果
+065031,香蕉（红皮）,Banana，red skin，from Hainan,水果类及其制品-热带亚热带水果
+065032,香蕉（红皮）,Banana，red skin，from Thailand,水果类及其制品-热带亚热带水果
+066101,白金瓜,"Conomon, white-skinned",水果类及其制品-瓜果类
+066103,哈密瓜,*Hami* cantaloup,水果类及其制品-瓜果类
+066104,黄河蜜瓜,*Yellow River* honey melon,水果类及其制品-瓜果类
+066105,金塔寺瓜,*Jintasi* melon,水果类及其制品-瓜果类
+066106,灵蜜瓜,*Lingmi* melon,水果类及其制品-瓜果类
+066107,麻醉瓜,*Chamring* melon,水果类及其制品-瓜果类
+066201x,西瓜（代表值）,Watermelon,水果类及其制品-瓜果类
+066202,西瓜（京欣一号）,"Watermelon, *Jingxin #1*",水果类及其制品-瓜果类
+066203,西瓜（郑州三号）,"Watermelon, *Zhengzhou #3*",水果类及其制品-瓜果类
+066204,西瓜（忠于6号，黑皮）,"Watermelon, *Zhongyu #6*, dark green-skinned",水果类及其制品-瓜果类
+066205,子瓜,Seed-watermelon,水果类及其制品-瓜果类
+066206,小西瓜［地雷瓜］,"Water melon, small",水果类及其制品-瓜果类
+089002,骆驼蹄,Camel leg,畜肉类及其制品-其他
+089003,骆驼掌,Camel hoof,畜肉类及其制品-其他
+089005,兔肉（野）,"Hare meat, wild",畜肉类及其制品-其他
+089006,鹿肉（养殖梅花鹿）,,畜肉类及其制品-其他
+082101x,牛肉（代表值，fat9g）,Beef，lean and fat,畜肉类及其制品-牛
+082102,牛肉（肋条）,Beef，short rib,畜肉类及其制品-牛
+082105,牛肉（里脊肉）［牛柳］,Beef，tenderloin,畜肉类及其制品-牛
+082108x,牛肉（代表值，瘦，fat3g）,Beef，lean,畜肉类及其制品-牛
+082109,牛蹄筋（生）,Beef，tendon，raw,畜肉类及其制品-牛
+082110,牛蹄筋（泡发）,Beef，tendon，soaked in water,畜肉类及其制品-牛
+082111,牛肉（背部肉）［上脑］,,畜肉类及其制品-牛
+082112,牛肉（里脊肉）［牛柳］,,畜肉类及其制品-牛
+082113,牛肉（臀部肉）［紫盖、白板］,,畜肉类及其制品-牛
+082114,牛肉（肩部肉）［肩肉］,,畜肉类及其制品-牛
+082115,牛肉（胸部肉）［牛胸］,,畜肉类及其制品-牛
+082116,牛肉（腹部肉）［牛腩］,,畜肉类及其制品-牛
+082117,牛肉（膝圆肉）［和尚头］,,畜肉类及其制品-牛
+082118,牛肉（股内肉）［针扒、米龙、黄瓜条］,,畜肉类及其制品-牛
+082119,牛肉（小腿肉）［牛展、牛腱子］,,畜肉类及其制品-牛
+082120,牦牛肉,,畜肉类及其制品-牛
+082121,牦牛牛腱肉（冻，鲜）,,畜肉类及其制品-牛
+082122,牦牛牛霖肉（冻，鲜）,,畜肉类及其制品-牛
+082210,牛百叶（黑）,,畜肉类及其制品-牛
+082302,煨牛肉（罐头）,Beef，stewed，lean and fat，canned,畜肉类及其制品-牛
+082304,咖哩牛肉干,Beef，curried，dried,畜肉类及其制品-牛
+082306,牛蹄筋（熟）,Beef，tendon，cooked,畜肉类及其制品-牛
+082307,牛肉（酱，五香）,,畜肉类及其制品-牛
+082308,牛肉（清香）,,畜肉类及其制品-牛
+082309,牛腱子（香叶）,,畜肉类及其制品-牛
+082310,牛肉干（长富牌）,,畜肉类及其制品-牛
+082311,牛肉干（沙爹牌）,,畜肉类及其制品-牛
+081101x,猪肉（代表值，fat30g）,Pork，lean and fat,畜肉类及其制品-猪
+081102,猪肥肉（肥，fat89g）,Pork，fatty,畜肉类及其制品-猪
+081110x,猪肉（瘦，fat8g）,,畜肉类及其制品-猪
+081111x,猪肉（fat12g）,,畜肉类及其制品-猪
+081112,猪肉（猪脖）,Pork，neck,畜肉类及其制品-猪
+081117,猪蹄筋,Pork，tendon,畜肉类及其制品-猪
+081118,猪头皮,Pork，head skin,畜肉类及其制品-猪
+081120,猪肘棒,Pork，hock,畜肉类及其制品-猪
+081121,猪肉（前臀尖，杜长大猪）,,畜肉类及其制品-猪
+081122,猪肉（前臀尖，良杂猪）,,畜肉类及其制品-猪
+081123,猪肉（后臀尖，杜长大猪）,,畜肉类及其制品-猪
+081124,猪肉（后臀尖，良杂猪）,,畜肉类及其制品-猪
+081125,猪肉（硬肋，杜长大猪）,,畜肉类及其制品-猪
+081126,猪肉（硬肋，良杂猪）,,畜肉类及其制品-猪
+081127,猪肉（通脊，杜长大猪）,,畜肉类及其制品-猪
+081128,猪肉（通脊，良杂猪）,,畜肉类及其制品-猪
+081130,猪皮,,畜肉类及其制品-猪
+081131,猪小排（杜长大猪）,,畜肉类及其制品-猪
+081132,猪小排（良杂猪）,,畜肉类及其制品-猪
+081133,猪腿肉（藏香猪）,,畜肉类及其制品-猪
+081206,猪脾,Pork，spleen,畜肉类及其制品-猪
+081209,猪肾（fat8g）［猪腰子］,,畜肉类及其制品-猪
+081216,猪肾（fat2g）［猪腰子］,,畜肉类及其制品-猪
+081302,宫爆肉丁（罐头）,"Pork, diced meat, with chili and peanuts, canned",畜肉类及其制品-猪
+081303,酱汁肉,"Pork, cooked with soy sauce",畜肉类及其制品-猪
+081305,腊肉（生，fat49g）,"Pork, cured meat, salted and smoked",畜肉类及其制品-猪
+081306,卤猪杂,"pork, offal, cooked in spices and soy sauce",畜肉类及其制品-猪
+081307,午餐肉（北京）,"Pork, Luncheon meat",畜肉类及其制品-猪
+081309,猪肉罐头（珍珠里脊丝，罐头）,"Pork, tenderloin strips and glutinous rice, canned",畜肉类及其制品-猪
+081311,猪肉（清蒸）,"Pork, steamed with salt and ginger",畜肉类及其制品-猪
+081313,猪肘棒（熟）,"Pork, hock, cooked",畜肉类及其制品-猪
+081315,福建式肉松,"Pork floss, Fujian style, with salt, soy sauce and sugar",畜肉类及其制品-猪
+081316,老年保健肉松,"Pork floss, for the elderly, with soy sauce and sugar",畜肉类及其制品-猪
+081317,太仓肉松,"Pork floss, *Taicang*, with salt, soy sauce and sugar",畜肉类及其制品-猪
+081318,火腿心全精肉（雪舫蒋牌）,,畜肉类及其制品-猪
+081319,火腿心肉（生，金云牌）,,畜肉类及其制品-猪
+081320,腊肉（生，fat68g）,,畜肉类及其制品-猪
+081323,猪肉罐头（香糟块肉）,,畜肉类及其制品-猪
+081324,猪里脊（熏烤小里脊）,,畜肉类及其制品-猪
+081325,猪肉脯,,畜肉类及其制品-猪
+081326,肉酥,,畜肉类及其制品-猪
+081328,扒猪脸,,畜肉类及其制品-猪
+081329,酱肘子,,畜肉类及其制品-猪
+081330,火腿肉（藏香猪）,,畜肉类及其制品-猪
+081331,风干肉（藏香猪）,,畜肉类及其制品-猪
+081401,茶肠,"Pork sausage, *tea sausage*, lightly spiced and salted",畜肉类及其制品-猪
+081402,大腊肠,"Pork sausage, lean and fat, smoked, large",畜肉类及其制品-猪
+081403,大肉肠,"Pork sausage, lean and fat, large",畜肉类及其制品-猪
+081405,儿童肠,"Pork sausage, for children",畜肉类及其制品-猪
+081408,红果肠,"Pork sausage, hawthorn flavored",畜肉类及其制品-猪
+081411,松江肠,"Pork sausage, *Songjiang* brand",畜肉类及其制品-猪
+081414,香肠（罐头）,"Pork sausage, lightly spiced and sweetened, canned",畜肉类及其制品-猪
+081415,火腿肠（小红肠）,"Pork ham sausage, finely ground filling, red-skinned",畜肉类及其制品-猪
+081416,火腿肠（小泥肠）,"Pork ham sausage, with minced meat filling",畜肉类及其制品-猪
+081417,午餐肠,"Pork sausage, luncheon sausage",畜肉类及其制品-猪
+081419,方腿,"Pork, luncheon, shaped into large squares",畜肉类及其制品-猪
+081420,火腿（fat27g）,"Pork, ham",畜肉类及其制品-猪
+081422,火腿肠（圆腿）,"Pork, luncheon",畜肉类及其制品-猪
+081423,脆皮肠,,畜肉类及其制品-猪
+081424,热狗肠,,畜肉类及其制品-猪
+081425,火腿肠（双汇牌）,,畜肉类及其制品-猪
+081426,火腿（fat3g）,,畜肉类及其制品-猪
+081427,火腿（宣威牌）,,畜肉类及其制品-猪
+081428,三明治火腿,,畜肉类及其制品-猪
+081429,午餐肉（上海梅林牌）,,畜肉类及其制品-猪
+083101x,羊肉（代表值，fat7g）,"Lamb, lean and fat",畜肉类及其制品-羊
+083102,羊肉（冻）,"Lamb, frozen",畜肉类及其制品-羊
+083103,羊肉（后腿，带骨）,"Lamb, leg, with bone",畜肉类及其制品-羊
+083106,羊肉（前腿，fat3g）,"Lamb, Shoulder",畜肉类及其制品-羊
+083108,羊肉（fat4g）,"Lamb, lean",畜肉类及其制品-羊
+083110,山羊肉（生）,"Goat, meat, raw",畜肉类及其制品-羊
+083112,羊蹄筋（泡发）,"Lamb, Tendon, soaked in water",畜肉类及其制品-羊
+083113,羊肉（上脑）,,畜肉类及其制品-羊
+083114,羊肉（腰窝）,,畜肉类及其制品-羊
+083117,羊肉片,,畜肉类及其制品-羊
+083302,羊肉（熟）,"Lamb, cooked",畜肉类及其制品-羊
+083303,羊肉串（电烤）,"Lamb, skewers, roasted in electric grill or oven",畜肉类及其制品-羊
+083306,羊肉干,"Lamb, dried",畜肉类及其制品-羊
+083307,羊肉（羊肉手抓）,"Lamb, boiled in large chunks and shredded with hands",畜肉类及其制品-羊
+083309,烧羊肉（五香）,,畜肉类及其制品-羊
+083310,羊肉串（生）,,畜肉类及其制品-羊
+084201,驴鞭,Donkey penis,畜肉类及其制品-驴
+084304,驴肉（五香）,,畜肉类及其制品-驴
+094101,火鸡腿肉,Turkey，leg meat,禽肉类及其制品-火鸡
+094301,火鸡腿（熟）,,禽肉类及其制品-火鸡
+091101x,鸡（代表值）,Chicken，whole,禽肉类及其制品-鸡
+091103,母鸡（一年内）,Chicken，young hen，whole,禽肉类及其制品-鸡
+091105,华青鸡,"Chicken, *Huaqing*, whole",禽肉类及其制品-鸡
+091106,沙鸡,Sandgrouse，whole,禽肉类及其制品-鸡
+091115,鸡块（带浆粉）,,禽肉类及其制品-鸡
+091116,野山鸡,,禽肉类及其制品-鸡
+091202,鸡肝（肉鸡）,Chicken，liver，broiler,禽肉类及其制品-鸡
+091303,炸鸡块［肯德基］,Chicken，'Kentucky'，fried,禽肉类及其制品-鸡
+091304,卤煮鸡,Chicken，stewed with soy sauce and sugar，whole,禽肉类及其制品-鸡
+091305,瓦罐鸡汤（肉）,Chicken soup，meat，cooked in clay pot,禽肉类及其制品-鸡
+091306,瓦罐鸡汤（汤）,Chicken soup，broth，cooked in clay pot,禽肉类及其制品-鸡
+091308,扒鸡（五香脱骨）,,禽肉类及其制品-鸡
+091310,童子鸡（熟）,,禽肉类及其制品-鸡
+092101x,鸭（代表值）,Duck，whole,禽肉类及其制品-鸭
+092102,公麻鸭,Duck，drake，whole,禽肉类及其制品-鸭
+092103,母麻鸭,Duck，hen，whole,禽肉类及其制品-鸭
+092105,鸭皮,Duck，skin,禽肉类及其制品-鸭
+092203,鸭肝（公麻鸭）,Duck，liver，drake,禽肉类及其制品-鸭
+092204,鸭肝（母麻鸭）,Duck，liver，hen,禽肉类及其制品-鸭
+092208,鸭血（公麻鸭）,Duck，blood，drake,禽肉类及其制品-鸭
+092209,鸭血（母麻鸭）,Duck，blood，hen,禽肉类及其制品-鸭
+092210,鸭胰,Duck，pancreas,禽肉类及其制品-鸭
+092212,鸭肫（公麻鸭）,Duck，gizzard，drake,禽肉类及其制品-鸭
+092213,鸭肫（母麻鸭）,Duck，gizzard，hen,禽肉类及其制品-鸭
+092214,鸭豉片,,禽肉类及其制品-鸭
+092302,北京填鸭,Beijing white duck，fatty，force-fed，whole,禽肉类及其制品-鸭
+092303,红烧鸭（罐头）,Duck，stewed in soy sauce，canned,禽肉类及其制品-鸭
+092305,酱鸭（加梅菜，罐头）,Duck，braised，with fermented cabbage，canned,禽肉类及其制品-鸭
+092307,烤鸭（老唐牌）,,禽肉类及其制品-鸭
+092308,烤鸭（全聚德牌）,,禽肉类及其制品-鸭
+093203,鹅血,,禽肉类及其制品-鹅
+093302,腊鹅,,禽肉类及其制品-鹅
+051001,草菇［大黑头细花草，稻菇］,Straw mushroom,菌藻类-菌类
+051003,地衣（水浸）,Lichens，soaked in water,菌藻类-菌类
+051005,猴头菇（罐装）,*Monkey head* mushroom，canned,菌藻类-菌类
+051007,黄蘑（水发）,Yellow mushroom，soaked in water,菌藻类-菌类
+051008,金针菇（鲜）［智力菇］,*Gold needle* mushroom，thin,菌藻类-菌类
+051009,金针菇（罐装）,"*Gold needle* mushroom, thin, canned",菌藻类-菌类
+051017,双孢蘑菇［洋蘑菇］,*Foreign* double button mushroom,菌藻类-菌类
+051019,香菇（鲜）［香蕈，冬菇］,Shitake mushroom,菌藻类-菌类
+051021,香杏丁蘑（干，大）,"*Apricot* mushroom, large sized, dried",菌藻类-菌类
+051022,香杏片口蘑（干）,"*Apricot* Mongolian mushroom, sliced, dried",菌藻类-菌类
+051023,羊肚菌（干）［干狼肚］,Morel mushroom,菌藻类-菌类
+051026,榛蘑（半干）［假蜜环菌］,"Bolete mushroom, dried",菌藻类-菌类
+051028,白蘑菇［双孢蘑菇、洋蘑菇］,Button mushroom,菌藻类-菌类
+051029,北风菌［荷叶离褶伞、一窝羊］,Friedchicken mushroom,菌藻类-菌类
+051030,草菇［大黑头细花草、稻菇］,"Straw mushroom, soaked in salted water, canned",菌藻类-菌类
+051032,干巴菌,Ganba fungus,菌藻类-菌类
+051033,红奶浆菌［多汁乳菇、谷熟菌］,Weeping milk cap,菌藻类-菌类
+051037,鸡油菌［黄丝菌、杏菌］,Chanterelle,菌藻类-菌类
+051038,鸡枞［蚁枞、伞把菇、鸡枞菌］,Termite mushroom,菌藻类-菌类
+051041,鸡枞花,Termite mushroom flowers,菌藻类-菌类
+051045,牛肝菌（鲜）［黄皮牛肝菌、黄皮疣柄牛肝菌、黄癞头］,-,菌藻类-菌类
+051047,牛眼睛菌（鲜）［马勃菌］,Puffball,菌藻类-菌类
+051048,平菇［糙皮侧耳、青蘑］,Oyster mushroom,菌藻类-菌类
+051050,松蘑（干）［松茸、松口蘑］,Matsutake，dried,菌藻类-菌类
+051052,血红菇（干）,Red mushroom，dried,菌藻类-菌类
+051053,元蘑（干）［亚侧耳、冬蘑、黄蘑］,Late fall oyster，dried,菌藻类-菌类
+051055,榛蘑（干）［小蜜环菌］,Honey mushroom，wild，dried,菌藻类-菌类
+051056,蛹虫草（干）,Cordyceps militaris,菌藻类-菌类
+052002,海带（鲜）［江白菜］,Kelp,菌藻类-藻类
+052003,海带［江白菜，昆布］,Kelp,菌藻类-藻类
+052005,海冻菜（干）［石花菜，冻菜］,"Agar agar, dried",菌藻类-藻类
+052009,螺旋藻（干）,"Spirulina, dried",菌藻类-藻类
+052010,裙带菜（干）［海芥菜，海木耳］,"Sea water fungus, dried",菌藻类-藻类
+052011,海带菜（鲜，姑香牌）,"Kelp sliver, with sugar, sesame and salt",菌藻类-藻类
+045101x,大白菜（代表值）,"*Bok choi*, white",蔬菜类及其制品-嫩茎叶花菜类
+045102,大白菜（白梗）［黄芽白］,"*Bok choi*, white",蔬菜类及其制品-嫩茎叶花菜类
+045103,大白菜（青白口）,"*Bok choi*, green",蔬菜类及其制品-嫩茎叶花菜类
+045104,大白菜（小白口）,"*Bok choi*, white",蔬菜类及其制品-嫩茎叶花菜类
+045105,白菜（脱水）,"Cabbage, dehydrated",蔬菜类及其制品-嫩茎叶花菜类
+045113,油菜（黑）,"Chinese cabbage, pakchoi",蔬菜类及其制品-嫩茎叶花菜类
+045114,油菜（脱水）,"Chinese cabbage, dehydrated",蔬菜类及其制品-嫩茎叶花菜类
+045115,油菜（小）,"Chinese cabbage, small",蔬菜类及其制品-嫩茎叶花菜类
+045117,大白菜（白口）,"Chinese cabbage, *Bok choi*, white leaves and stems, raw",蔬菜类及其制品-嫩茎叶花菜类
+045118,大白菜（青口）,"Chinese cabbage, *Bok choi*, green leaves and stems, raw",蔬菜类及其制品-嫩茎叶花菜类
+045120,小白菜［青菜］,"*Bok choy*, petiole, raw",蔬菜类及其制品-嫩茎叶花菜类
+045126,油菜心,baby cabbage,蔬菜类及其制品-嫩茎叶花菜类
+045201,圆白菜，卷心菜,Cabbage,蔬菜类及其制品-嫩茎叶花菜类
+045203,菜花（脱水）［脱水花椰菜］,"Cauliflower, dehydrated",蔬菜类及其制品-嫩茎叶花菜类
+045205,芥菜（鲜）［雪里红，雪菜］,Crispifolia mustard greens,蔬菜类及其制品-嫩茎叶花菜类
+045207,芥菜（茎用，鲜）［青头菜］,Mustard stem,蔬菜类及其制品-嫩茎叶花菜类
+045208,芥菜（小叶，鲜）［小芥菜］,"Mustard greens, small leaf",蔬菜类及其制品-嫩茎叶花菜类
+045210,结球甘蓝（绿）［圆白菜］,"Cabbage, green, raw",蔬菜类及其制品-嫩茎叶花菜类
+045211,结球甘蓝（紫）［圆白菜］,"Cabbage, purple, raw",蔬菜类及其制品-嫩茎叶花菜类
+045212,抱子甘蓝［小圆白菜］,"Brussels sprouts, raw",蔬菜类及其制品-嫩茎叶花菜类
+045215,芥蓝［甘蓝菜、盖蓝菜］,"Kale, raw",蔬菜类及其制品-嫩茎叶花菜类
+045216,菜花（白色）［花椰菜］,"Cauliflower, white, raw",蔬菜类及其制品-嫩茎叶花菜类
+045301,菠菜（鲜）［赤根菜］,Spinach,蔬菜类及其制品-嫩茎叶花菜类
+045302,菠菜（脱水）,"Spinach, dehydrated",蔬菜类及其制品-嫩茎叶花菜类
+045303,冬寒菜（鲜）［冬苋菜，冬葵］,Mallow,蔬菜类及其制品-嫩茎叶花菜类
+045307,萝卜缨（白）,"Radish leaf, white root",蔬菜类及其制品-嫩茎叶花菜类
+045308,萝卜缨（青）,"Radish leaf, green root",蔬菜类及其制品-嫩茎叶花菜类
+045310,落葵［木耳菜，软浆菜］,"Vinespinach, red",蔬菜类及其制品-嫩茎叶花菜类
+045317,香菜（鲜）［芫荽］,Coriander leaf,蔬菜类及其制品-嫩茎叶花菜类
+045318,香菜（脱水）,"Coriander leaf, dehydrated",蔬菜类及其制品-嫩茎叶花菜类
+045321,茼蒿（鲜）［蓬蒿菜，艾菜］,"Chrysanthemum crown daisy, greens",蔬菜类及其制品-嫩茎叶花菜类
+045322,茴香（鲜）［小茴香］,Fennel,蔬菜类及其制品-嫩茎叶花菜类
+045323,荠菜（鲜）［蓟菜，菱角菜］,Shepherd's purse,蔬菜类及其制品-嫩茎叶花菜类
+045324,莴笋（鲜）［莴苣］,Lettuce stem,蔬菜类及其制品-嫩茎叶花菜类
+045331,芹菜（茎）［旱芹，药芹］,"Chinese celery stem, raw",蔬菜类及其制品-嫩茎叶花菜类
+045332,西芹［西洋芹菜，美芹］,"Celery stem, raw",蔬菜类及其制品-嫩茎叶花菜类
+045333,生菜［叶用莴苣］,"Endive lettuce, curl leafed, raw",蔬菜类及其制品-嫩茎叶花菜类
+045334,油麦菜,"Romaine lettuce, raw",蔬菜类及其制品-嫩茎叶花菜类
+045335,叶甜菜（白梗）,"Beta cicla, raw",蔬菜类及其制品-嫩茎叶花菜类
+045336,莴笋叶［莴苣菜］,"Lettuce, leaf, raw",蔬菜类及其制品-嫩茎叶花菜类
+045337,蕹菜［空心菜、藤藤菜］,"Water spinach, raw",蔬菜类及其制品-嫩茎叶花菜类
+045339,球茎茴香［甜茴香、意大利茴香］,"Anise, raw",蔬菜类及其制品-嫩茎叶花菜类
+045403,鞭笋（鲜）［马鞭笋］,Summer bamboo shoot,蔬菜类及其制品-嫩茎叶花菜类
+045407,毛笋（鲜）［毛竹笋］,baby bamboo shoot,蔬菜类及其制品-嫩茎叶花菜类
+045411,百合（脱水）,"Lily, dehydrated",蔬菜类及其制品-嫩茎叶花菜类
+045412,金针菜（鲜）［黄花菜］,Daylily flower,蔬菜类及其制品-嫩茎叶花菜类
+045415,芦笋（绿）［石刁柏、龙须菜］,Asparagus stem，raw,蔬菜类及其制品-嫩茎叶花菜类
+045416,芦笋（紫）,Asparagus stem，purple，raw,蔬菜类及其制品-嫩茎叶花菜类
+045417,结球菊苣（红）,Radicchio Chicory，red，raw,蔬菜类及其制品-嫩茎叶花菜类
+045419,穿心莲,Andrographis paniculata，leaf,蔬菜类及其制品-嫩茎叶花菜类
+045420,红薯叶,Sweet potato leaves,蔬菜类及其制品-嫩茎叶花菜类
+045421,南瓜藤,Pumpkin Tender leaves,蔬菜类及其制品-嫩茎叶花菜类
+045422,三七尖,Sanqi Tender leaves,蔬菜类及其制品-嫩茎叶花菜类
+045423,棠梨花,Tangli flower,蔬菜类及其制品-嫩茎叶花菜类
+045424,洋丝瓜苗,Towel gourd green shoots,蔬菜类及其制品-嫩茎叶花菜类
+041101,白萝卜（鲜）［莱菔］,Radish，white skin and flesh，raw,蔬菜类及其制品-根菜类
+041102,卞萝卜［红皮萝卜］,Radish，red skin and white flesh，round，raw,蔬菜类及其制品-根菜类
+041103,红旦旦萝卜［樱桃萝卜，小水萝卜］,Radish，red skin,蔬菜类及其制品-根菜类
+041104,红萝卜［卞萝卜］,Red radish,蔬菜类及其制品-根菜类
+041105,红心萝卜［心里美］,Radish，red flesh,蔬菜类及其制品-根菜类
+041106,花叶萝卜,radish，Petal leaf,蔬菜类及其制品-根菜类
+041110,红心萝卜［心里美］,*Beautiful heart *radish，red flesh and green skin,蔬菜类及其制品-根菜类
+041112,白萝卜（圆）,Radish，white skin and flesh，round，raw,蔬菜类及其制品-根菜类
+041115,樱桃萝卜,Cherry radish，raw,蔬菜类及其制品-根菜类
+041203,胡萝卜（脱水）,Carrot，dehydrated,蔬菜类及其制品-根菜类
+041204,胡萝卜,Carrot，yellow，raw,蔬菜类及其制品-根菜类
+041302,苤蓝［玉蔓菁，球茎甘蓝，大头菜］,Kohlrabi,蔬菜类及其制品-根菜类
+041401,甜菜根（鲜）［甜菜头，糖萝卜］,Beetroot,蔬菜类及其制品-根菜类
+041402,根芹［根洋芹、球根塘蒿］,Celeriac，raw,蔬菜类及其制品-根菜类
+041403,紫菜头,Garden beet，purple skin and flesh，raw,蔬菜类及其制品-根菜类
+046001,慈姑（鲜）［乌芋，白地果］,Arrowhead,蔬菜类及其制品-水生蔬菜类
+046002,豆瓣菜（鲜）［西洋菜，水田芥］,Watercress,蔬菜类及其制品-水生蔬菜类
+046005,蒲菜（鲜）［香蒲，甘蒲，野茭白］,Cattail,蔬菜类及其制品-水生蔬菜类
+046007,茭白（鲜）［茭笋，茭粑］,Water bamboo,蔬菜类及其制品-水生蔬菜类
+046008,荸荠（鲜）［马蹄，地栗］,Water chestnut,蔬菜类及其制品-水生蔬菜类
+046011,红菱,,蔬菜类及其制品-水生蔬菜类
+043101x,茄子（代表值）,Eggplant,蔬菜类及其制品-茄果瓜菜类
+043102,茄子（绿皮）,"Eggplant, long, pale green skin",蔬菜类及其制品-茄果瓜菜类
+043106,番茄（整个，罐头）,"Tomato, whole, canned",蔬菜类及其制品-茄果瓜菜类
+043112,甜椒（脱水）,"Sweet pepper, dehydrated",蔬菜类及其制品-茄果瓜菜类
+043115,茄子（白皮、长）,"Eggplant, long, white skin, raw",蔬菜类及其制品-茄果瓜菜类
+043116,茄子（紫皮、长）,"Eggplant, long, dark purple skin, raw",蔬菜类及其制品-茄果瓜菜类
+043117,茄子（紫皮、圆）,"Eggplant, round, dark purple skin, raw",蔬菜类及其制品-茄果瓜菜类
+043118,香瓜茄,"Pepino, raw",蔬菜类及其制品-茄果瓜菜类
+043121,辣椒（小红尖辣椒）,"Chilli or hot pepper, red, small, raw",蔬菜类及其制品-茄果瓜菜类
+043122,辣椒（小红尖辣椒、干）,"Chilli or hot pepper, red, small, raw, dried",蔬菜类及其制品-茄果瓜菜类
+043123,辣椒（青、尖）,"Chilli or hot pepper, green, pointed tip, raw",蔬菜类及其制品-茄果瓜菜类
+043204,方瓜,Pumpkin,蔬菜类及其制品-茄果瓜菜类
+043207,葫芦条（干）,"Calabash strip, dried",蔬菜类及其制品-茄果瓜菜类
+043208,黄瓜（鲜）［胡瓜］,Cucumber,蔬菜类及其制品-茄果瓜菜类
+043211,金丝瓜［裸瓣瓜］,Cochinchina gymnopetalum,蔬菜类及其制品-茄果瓜菜类
+043212,苦瓜（鲜）［凉瓜，癞瓜］,"Balsampear, bitter melon",蔬菜类及其制品-茄果瓜菜类
+043213,南瓜（鲜）［倭瓜，番瓜］,Pumpkin,蔬菜类及其制品-茄果瓜菜类
+043219,面西胡瓜,"Summer squash, yellow",蔬菜类及其制品-茄果瓜菜类
+043220,小西胡瓜,"Summer squash, green",蔬菜类及其制品-茄果瓜菜类
+043223,黄金西葫芦,"Zucchini, Golden, raw",蔬菜类及其制品-茄果瓜菜类
+043224,黄茎瓜［小南瓜］,"Calabaza, raw",蔬菜类及其制品-茄果瓜菜类
+043225,迷你黄瓜［荷兰乳黄瓜］,"Mini cucumber, raw",蔬菜类及其制品-茄果瓜菜类
+044101,大蒜（白皮，鲜）［蒜头］,Garlic bulb,蔬菜类及其制品-葱蒜类
+044102,大蒜（脱水）,Garlic bulb，dehydrated,蔬菜类及其制品-葱蒜类
+044103,大蒜（紫皮，鲜）［蒜头］,Garlic bulb，purple skin,蔬菜类及其制品-葱蒜类
+044104,青蒜（青葱）,Leeks，young leaf,蔬菜类及其制品-葱蒜类
+044105,蒜黄（黄色）,Garlic greens，yellow leaf,蔬菜类及其制品-葱蒜类
+044106,蒜苗（绿色，青蒜）,Garlic stalk,蔬菜类及其制品-葱蒜类
+044107,蒜薹（圆）,Garlic scapes,蔬菜类及其制品-葱蒜类
+044202,大葱（红皮）,Scallion，red skin,蔬菜类及其制品-葱蒜类
+044203,分葱［四季葱，菜葱］,Fistular onion，chire,蔬菜类及其制品-葱蒜类
+044207,细香葱［香葱、四季葱］,Chive，raw,蔬菜类及其制品-葱蒜类
+044301,洋葱（鲜）［葱头］,Onion bulb,蔬菜类及其制品-葱蒜类
+044302,洋葱（白皮，脱水）,Onion bulb，white skin，dehydrated,蔬菜类及其制品-葱蒜类
+044303,洋葱（紫皮，脱水）,Onion bulb，purple skin，dehydrated,蔬菜类及其制品-葱蒜类
+044402,韭黄（韭芽，黄色）,Chives，yellow,蔬菜类及其制品-葱蒜类
+044403,韭薹,Chives flowering stalk,蔬菜类及其制品-葱蒜类
+044501,薤［皎头］,Longstamen onion bulb,蔬菜类及其制品-葱蒜类
+044502,薤白（鲜）［小根蒜，山蒜，团蒜］,Longstamen onion bulb,蔬菜类及其制品-葱蒜类
+047101,大薯（鲜）［参薯］,Winged yam,蔬菜类及其制品-薯芋类
+047102,豆薯（鲜）［凉薯，地瓜，沙葛］,Yambean,蔬菜类及其制品-薯芋类
+047103,葛（鲜）［葛薯，粉葛］,Kudzu,蔬菜类及其制品-薯芋类
+047104,山药（鲜）［薯蓣，大薯］,Yam,蔬菜类及其制品-薯芋类
+047105,山药（干）,Yam，dried,蔬菜类及其制品-薯芋类
+047203,芋头［芋艿、毛芋］,Taro，raw,蔬菜类及其制品-薯芋类
+047204,芋头（煮）,Taro，boiled,蔬菜类及其制品-薯芋类
+047301,姜（鲜）［黄姜］,Ginger,蔬菜类及其制品-薯芋类
+047304,洋姜（鲜）［菊芋，鬼子姜］,Jerusalem artichoke,蔬菜类及其制品-薯芋类
+048004,白沙蒿（鲜）［沙蒿］,Ciliatescale wormwood,蔬菜类及其制品-野生蔬菜类
+048005,白沙蒿子（干）［沙蒿子］,Ciliatescale wormwood seeds,蔬菜类及其制品-野生蔬菜类
+048006,白薯叶（鲜）［甘薯叶］,Hispid yam leaf,蔬菜类及其制品-野生蔬菜类
+048008,败酱（鲜）［胭脂麻］,Whiteflower patrinia,蔬菜类及其制品-野生蔬菜类
+048009,扁蓄菜（鲜）［竹节草］,Common knotgrass,蔬菜类及其制品-野生蔬菜类
+048011,刺儿菜（鲜）［小蓟，蓟蓟菜］,Common cephalanoplos,蔬菜类及其制品-野生蔬菜类
+048013,达乌里胡枝子（鲜）［牛枝子，豆豆苗］,Dahurian bushclover,蔬菜类及其制品-野生蔬菜类
+048014,达乌里胡枝子子（鲜）［牛枝子子，豆豆苗子］,Dahurian bushclover seeds,蔬菜类及其制品-野生蔬菜类
+048015,大玻璃草叶（鲜）［大车前］,Rippleseed plantain,蔬菜类及其制品-野生蔬菜类
+048016,大巢菜（鲜）［野苕子，野豌豆］,Giant vetch,蔬菜类及其制品-野生蔬菜类
+048017,大蓟叶（鲜）［飞廉叶］,Japanese thistle leaf,蔬菜类及其制品-野生蔬菜类
+048018,地肤（鲜）［益明，扫帚苗］,Belvedere,蔬菜类及其制品-野生蔬菜类
+048019,地笋（鲜）［地古牛，地瓜儿苗叶］,Bugleweed,蔬菜类及其制品-野生蔬菜类
+048022,独行菜（宽，鲜）,Peppergrass,蔬菜类及其制品-野生蔬菜类
+048024,胡枝子（鲜）［山豆子］,Shrub lespedeza,蔬菜类及其制品-野生蔬菜类
+048025,槐花（鲜）［洋槐花，豆槐花］,Japanese pagoda tree,蔬菜类及其制品-野生蔬菜类
+048027,碱蓬（鲜）［棉蓬，猪毛菜］,Common russian thistle,蔬菜类及其制品-野生蔬菜类
+048029,轮叶党参,Lance asiabell,蔬菜类及其制品-野生蔬菜类
+048030,罗勒［兰香］,Basil,蔬菜类及其制品-野生蔬菜类
+048031,马齿苋（鲜）［长寿菜，瓜子菜］,Purslane,蔬菜类及其制品-野生蔬菜类
+048032,马兰头（鲜）［马兰，鸡儿肠，路边菊］,"Kalimeris, Indica",蔬菜类及其制品-野生蔬菜类
+048033,麦瓶草（鲜）［米瓦罐］,Silene,蔬菜类及其制品-野生蔬菜类
+048036,爬景天（鲜）［石头菜］,Gypsophila,蔬菜类及其制品-野生蔬菜类
+048037,喷瓜,Squirting cucumber,蔬菜类及其制品-野生蔬菜类
+048038,婆罗门参（白，鲜）,"Oyster plant, white",蔬菜类及其制品-野生蔬菜类
+048039,婆罗门参（黑，鲜）［鸦葱］,"Oyster plant, black",蔬菜类及其制品-野生蔬菜类
+048040,蒲公英叶（鲜）［黄花苗叶，孛孛丁叶］,Dandelion greens,蔬菜类及其制品-野生蔬菜类
+048041,掐不齐（鲜）［鸡眼草，牛黄草］,Japan clover,蔬菜类及其制品-野生蔬菜类
+048042,清明菜（鲜）［鼠曲菜］,Cudweed,蔬菜类及其制品-野生蔬菜类
+048044,沙参叶（鲜）［白参］,Upright ladybell,蔬菜类及其制品-野生蔬菜类
+048045,沙蓬子（鲜）［沙米］,Squarrose agriophyllum,蔬菜类及其制品-野生蔬菜类
+048046,山苦荬叶（鲜）［启明菜叶］,Ixeris,蔬菜类及其制品-野生蔬菜类
+048047,食用大黄（鲜）,rhubarb root,蔬菜类及其制品-野生蔬菜类
+048048,食用黄麻,Jute,蔬菜类及其制品-野生蔬菜类
+048049,酸模（鲜）,Garden sorrel,蔬菜类及其制品-野生蔬菜类
+048051,土三七（鲜）［景天三七］,Aizoon stonecrop,蔬菜类及其制品-野生蔬菜类
+048052,歪头菜（鲜）［草豆，二叶萩］,Pair vetch,蔬菜类及其制品-野生蔬菜类
+048053,梧桐子（鲜）［瓢儿果］,Phoenix tree,蔬菜类及其制品-野生蔬菜类
+048054,夏枯草（鲜）［铁色草］,Asian selfheal,蔬菜类及其制品-野生蔬菜类
+048055,香椿（鲜）［香椿芽］,"Toona leaf, young",蔬菜类及其制品-野生蔬菜类
+048056,香茅,Citronella,蔬菜类及其制品-野生蔬菜类
+048057,小旋花（鲜）［狗儿蔓］,Ivy glorybind,蔬菜类及其制品-野生蔬菜类
+048058,鸭跖草（鲜）［竹叶菜，淡竹叶］,Common dayflower,蔬菜类及其制品-野生蔬菜类
+048059,野葱（鲜）［沙葱，麦葱］,Yellowflower onion,蔬菜类及其制品-野生蔬菜类
+048060,野韭菜（鲜）［山韭］,Aging onion,蔬菜类及其制品-野生蔬菜类
+048061,野菊（鲜）,Indian dendranthema,蔬菜类及其制品-野生蔬菜类
+048062,野蒜（鲜）［小蒜，野葱］,"Wild onion, young leaf and bulb",蔬菜类及其制品-野生蔬菜类
+048063,野苋菜（鲜）［假苋菜］,Wrinkledfruit amaranth,蔬菜类及其制品-野生蔬菜类
+048064,茵陈蒿（鲜）［茵陈］,Capillary wormwood,蔬菜类及其制品-野生蔬菜类
+048067,珍珠花菜,Clethra loosestrife,蔬菜类及其制品-野生蔬菜类
+048068,紫花桔梗,Balloonflower,蔬菜类及其制品-野生蔬菜类
+048069,紫萼香茶菜,Purplehair rabdosia,蔬菜类及其制品-野生蔬菜类
+048072,苜蓿子（干）［紫苜蓿子］,Medic,蔬菜类及其制品-野生蔬菜类
+048073,茴芹（鲜）,Diversifolious pimpinella,蔬菜类及其制品-野生蔬菜类
+048074,荠菜（鲜）［野荠］,Knotweed,蔬菜类及其制品-野生蔬菜类
+048075,蒌蒿（鲜）,Seleng wormwood,蔬菜类及其制品-野生蔬菜类
+048076,蕨菜（鲜）［龙头菜，如意菜］,Wild brake,蔬菜类及其制品-野生蔬菜类
+048077,蕨菜（脱水）,"Bracken, dehydrated",蔬菜类及其制品-野生蔬菜类
+048078,蕨麻（干）［鹅绒委陵菜］,Silverweed cinquefoil,蔬菜类及其制品-野生蔬菜类
+048079,枸杞菜（鲜）［枸杞，地骨］,Wolfberry leaf,蔬菜类及其制品-野生蔬菜类
+048080,酢浆草（鲜）［酸酸草，酸溜溜］,Garden sorrel,蔬菜类及其制品-野生蔬菜类
+048081,苦苣菜［苦菜，天精菜］,"Common sow thistle, raw",蔬菜类及其制品-野生蔬菜类
+048083,鱼腥草（叶）［蕺菜，臭菜］,"Heartleaf houttuynia, leaf, raw",蔬菜类及其制品-野生蔬菜类
+048085,刺五加尖,"Acanthopanax senticosus, tender leaf",蔬菜类及其制品-野生蔬菜类
+048086,枸杞叶,"leaf, Chinese wolf berry",蔬菜类及其制品-野生蔬菜类
+048087,灰灰菜（干，藜）,"Chenopodium album Linn, wild vegetables",蔬菜类及其制品-野生蔬菜类
+048088,荆芥,Herba schizonepetae,蔬菜类及其制品-野生蔬菜类
+042102,蚕豆（鲜）,Broad bean，with double seed coats,蔬菜类及其制品-鲜豆类
+042108,龙牙豆（鲜）［玉豆］,Kidney bean,蔬菜类及其制品-鲜豆类
+042109,毛豆（鲜）［青豆，菜用大豆］,*Pale green* soybean，with seed coat,蔬菜类及其制品-鲜豆类
+042110,四季豆（菜豆）,Beans，snap all season,蔬菜类及其制品-鲜豆类
+042113,油豆角（鲜）［多花菜豆］,Scarlet runner bean,蔬菜类及其制品-鲜豆类
+042114,垅船豆（鲜）,Ridge bean，green,蔬菜类及其制品-鲜豆类
+042118,扁豆,Hyacinth bean，green，with husk，raw,蔬菜类及其制品-鲜豆类
+042120,四季豆［菜豆、芸豆］,Kidney bean，green，with husk，raw,蔬菜类及其制品-鲜豆类
+042121,四棱豆［杨桃豆、翅豆］,Winged bean，with husk，raw,蔬菜类及其制品-鲜豆类
+042122,甜脆荷兰豆［甜豆］,Sugar pea，with husk，raw,蔬菜类及其制品-鲜豆类
+042201,发芽豆,Broad bean，sprouted，with seed coat,蔬菜类及其制品-鲜豆类
+042207,黑豆苗,Seedling，black bean，raw,蔬菜类及其制品-鲜豆类
+022101,蚕豆淀粉,Broad bean starch,薯类淀粉及其制品-淀粉类
+022102,豌豆淀粉,Pea starch,薯类淀粉及其制品-淀粉类
+022106,桂花藕粉,Lotus root starch，with osmanthus flower,薯类淀粉及其制品-淀粉类
+022108,淀粉（小麦）,Starch，wheat,薯类淀粉及其制品-淀粉类
+022109,淀粉（大米）,Starch，rice,薯类淀粉及其制品-淀粉类
+022110,淀粉（马铃薯）,Starch，potato,薯类淀粉及其制品-淀粉类
+022111,淀粉（甘薯）,Starch，sweet potato,薯类淀粉及其制品-淀粉类
+022112,煎炸粉,Potato starch flour，for pan-frying,薯类淀粉及其制品-淀粉类
+022202,豌豆粉丝,Pea starch noodle,薯类淀粉及其制品-淀粉类
+021101,马铃薯［土豆、洋芋］,Potato，white,薯类淀粉及其制品-薯类
+021102,马铃薯丁（脱水）,Potato，slab，dehydrated,薯类淀粉及其制品-薯类
+021105,马铃薯（烤）,Potato，baked，peeled,薯类淀粉及其制品-薯类
+021106,马铃薯（蒸）,Potato，steamed，peeled,薯类淀粉及其制品-薯类
+021107,马铃薯（煮）,Potato，boiled，peeled,薯类淀粉及其制品-薯类
+021108,马铃薯全粉,Potato flour,薯类淀粉及其制品-薯类
+021205,甘薯（红心）［山芋、红薯］,Sweet potato，red flesh，raw,薯类淀粉及其制品-薯类
+111101x,鸡蛋（代表值）,Chicken，egg,蛋类及其制品-鸡蛋
+111107,鸡蛋黄,Chicken，egg yolk,蛋类及其制品-鸡蛋
+111110,鸡蛋（藏鸡蛋）,,蛋类及其制品-鸡蛋
+111111,鸡蛋（乌鸡蛋，绿皮）,,蛋类及其制品-鸡蛋
+111201,鸡蛋粉［全蛋粉］,Chicken，egg powder，whole,蛋类及其制品-鸡蛋
+111203,松花蛋（鸡蛋）,*Chicken，century egg， preserved in lime,蛋类及其制品-鸡蛋
+111204,鸡蛋（煮）,,蛋类及其制品-鸡蛋
+112101,鸭蛋,Duck，egg，whole,蛋类及其制品-鸭蛋
+112201,松花蛋（鸭蛋）［皮蛋］,"Duck, century egg，preserved in powdered lime",蛋类及其制品-鸭蛋
+112202,鸭蛋（咸鸭蛋，生）,"Duck，egg，whole，preserved in salt, raw",蛋类及其制品-鸭蛋
+112203,鸭蛋（咸鸭蛋，煮）,,蛋类及其制品-鸭蛋
+113101,鹅蛋,Goose egg，whole,蛋类及其制品-鹅蛋
+113103,鹅蛋黄,Goose egg yolk,蛋类及其制品-鹅蛋
+114101,鹌鹑蛋,Quail egg，whole,蛋类及其制品-鹌鹑蛋
+114201,鹌鹑蛋（五香罐头）,Quail egg，whole，flavored with five spice，canned,蛋类及其制品-鹌鹑蛋
+019003,糜子米（炒米）,"Prosomillet, roasted",谷类及其制品-其他
+019006,荞麦（带皮）,"Buckwheat, with hull",谷类及其制品-其他
+019010,荞麦面,"Buckwheat flour, refined",谷类及其制品-其他
+019012,燕麦,Quinoa,谷类及其制品-其他
+019013,藜麦（散装）,Quinoa (Green Agriculture),谷类及其制品-其他
+019014,藜麦（散装）,Quinoa (AOJIA),谷类及其制品-其他
+019201,高粱面面条,"Sorghum noodle, wheat flour added, dried, raw",谷类及其制品-其他
+014102,黑大麦,"Barley grain, naked, black, raw",谷类及其制品-大麦
+014201,肚里黄,"Naked barley grain, yellow inside",谷类及其制品-大麦
+015104,小米（黄）,"Foxtail millet, hulled, yellow, raw",谷类及其制品-小米黄米
+011101,小麦,Wheat grain,谷类及其制品-小麦
+011102,五谷香,Wheat grain，*Fragrant crops*,谷类及其制品-小麦
+011201x,小麦粉（代表值）,Wheat flour,谷类及其制品-小麦
+011203,小麦粉（特二粉）,Wheat flour，refined，special grade2,谷类及其制品-小麦
+011204,小麦胚粉,Wheat germ flour,谷类及其制品-小麦
+011205,麸皮,Wheat bran,谷类及其制品-小麦
+011207,小麦粉（富强粉、特一粉）,Wheat flour，refined，special grade 1,谷类及其制品-小麦
+011208,小麦粉（特制）,Wheat flour，specially refined,谷类及其制品-小麦
+011301x,挂面（代表值）,Wheat noodle，dried,谷类及其制品-小麦
+011304,挂面（精制龙须面）,Wheat noodle，lysine enriched wheat flour，dried,谷类及其制品-小麦
+011305x,面条（生，代表值）,Wheat noodle，fresh,谷类及其制品-小麦
+011308,面条（特粉，切面）,Wheat noodle，special grade 1 wheat flour,谷类及其制品-小麦
+011311,面条（虾蓉面）,Wheat noodle，shrimp flavoured,谷类及其制品-小麦
+011314,龙须面（素）,Vermicelli，from wheat flour，plain or vegetarian，dried，raw,谷类及其制品-小麦
+011315,龙须面（鸡蛋）,Vermicelli，from wheat flour，egg powder added，dried，raw,谷类及其制品-小麦
+011317,面条（富强粉，煮）,Noodle，from refined wheat flour，boiled，drained,谷类及其制品-小麦
+011404x,馒头（代表值）,Wheat bun，leavened，steamed,谷类及其制品-小麦
+011410,花卷（加牛奶）,Bun，twisted，form refined wheat flour，milk and salt added，leavened，steamed,谷类及其制品-小麦
+011503,面筋（肉馅）,Wheat gluten，filled with mince pork,谷类及其制品-小麦
+013106,玉米面（强化豆粉）,"Corn flour, enriched with soybean flour",谷类及其制品-玉米
+013108,玉米粒（黄、干）,"Corn grain, yellow, dried, raw",谷类及其制品-玉米
+013202,玉米面面条,"Corn noodle, wheat flour added, dried, raw",谷类及其制品-玉米
+012001x,稻米（代表值）,"Rice, grained",谷类及其制品-稻米
+012102,粳米（标二）,"Round grained rice, standard grade 2",谷类及其制品-稻米
+012103,粳米（标三）,"Round grained rice, standard grade 3",谷类及其制品-稻米
+012104,粳米（标四）,"Round grained rice, standard grade 4",谷类及其制品-稻米
+012105,粳米（特等）,"Round grained rice, special grade",谷类及其制品-稻米
+012106,粳米（极品精米）,"Rice, round grain, refined, raw",谷类及其制品-稻米
+012107,粳米（西域王米）,"Rice, round grain, refined, raw, from Xinjiang",谷类及其制品-稻米
+012108,粳米（小站稻米）,"Rice, round grain, refined, raw, from Tianjin",谷类及其制品-稻米
+012201,籼米（标一）,"Long grained rice, standard grade 1",谷类及其制品-稻米
+012203,籼米（优标）,"Long grained rice, special grade",谷类及其制品-稻米
+012204,早籼,"Long grained rice, early crop, unhulled",谷类及其制品-稻米
+012205,早籼（标一）,"Long grained rice, early crop, standard grade 1",谷类及其制品-稻米
+012206,早籼（标二）,"Long grained rice, early crop, standard grade 2",谷类及其制品-稻米
+012207,早籼（特等）,"Long grained rice, early crop, special grade",谷类及其制品-稻米
+012208,晚籼（标一）,"Long grained rice, late crop, standard grade 1",谷类及其制品-稻米
+012209,晚籼（标二）,"Long grained rice, late crop, standard grade 2",谷类及其制品-稻米
+012210,晚籼（特等）,"Long grained rice, late crop, special grade",谷类及其制品-稻米
+012211,籼稻（红）,"Long grained rice, red, unhulled",谷类及其制品-稻米
+012212,黑米,"Long grained rice, purple",谷类及其制品-稻米
+012213,香米,"Long grained rice, fragrant",谷类及其制品-稻米
+012215,香米,"Rice, long grain, fragrant, refined, raw",谷类及其制品-稻米
+012216,糙米,brown rice,谷类及其制品-稻米
+012301,糯米［江米］,"Glutinous rice, regular grade",谷类及其制品-稻米
+012302,优糯米,"Glutinous rice, special grade",谷类及其制品-稻米
+012303,早糯谷,"Glutinous rice, early crop, unhulled",谷类及其制品-稻米
+012305,粳糯米,"Glutinous rice, round grained",谷类及其制品-稻米
+012306,籼糯米,"Glutinous rice, long grained",谷类及其制品-稻米
+012401x,米饭（蒸，代表值）,"Rice, steamed",谷类及其制品-稻米
+012402,粳米饭（蒸）,"Round grained rice, steamed",谷类及其制品-稻米
+012407,高蛋白豆米粉（籼米）,"Long grained rice flour, high-protein, soybean flour enriched",谷类及其制品-稻米
+012408,籼米饭（蒸）,"Rice, long grain, moderately refined, steamed",谷类及其制品-稻米
+012410,米粉,"Rice noodle, dried, raw",谷类及其制品-稻米
+012411,河粉,"Rice noodle, flattened, dried, raw",谷类及其制品-稻米
+129003,海参（水浸）,"Sea cucumber, soaked in water",鱼虾蟹贝类-其他
+129006,墨鱼（鲜，曼氏无针乌贼）,"Cuttlefish, fresh",鱼虾蟹贝类-其他
+129007,墨鱼（干，曼氏无针乌贼）,"Cuttlefish, dried",鱼虾蟹贝类-其他
+129008,鱿鱼（鲜，中国枪乌贼）［枪乌贼］,"Squid, fresh",鱼虾蟹贝类-其他
+129009,鱿鱼（干，中国枪乌贼）,"Squid, dried",鱼虾蟹贝类-其他
+129012,章鱼（章鱼肉）［八爪鱼］,Octopus ocellatus,鱼虾蟹贝类-其他
+129013,章鱼［八爪鱼］,"Octopus, Octopodidae",鱼虾蟹贝类-其他
+129015,乌龟（龟板）,,鱼虾蟹贝类-其他
+129016,乌龟（肉）,,鱼虾蟹贝类-其他
+129018,鱼翅（干）,,鱼虾蟹贝类-其他
+129019,棘参（鲜）,,鱼虾蟹贝类-其他
+129021,梅花参（泡发）,,鱼虾蟹贝类-其他
+129022,墨鱼（干）,,鱼虾蟹贝类-其他
+129301,墨鱼圈,,鱼虾蟹贝类-其他
+122101,白米虾［水虾米］,*White rice* shrimp,鱼虾蟹贝类-虾
+122102,斑节对虾［草虾］,Giant tiger prawn,鱼虾蟹贝类-虾
+122103,长毛对虾［大虾、白露虾］,*Long feeler* prawn,鱼虾蟹贝类-虾
+122104,蝲蛄［刺蛄、大头虾］,Procambarus clarkia,鱼虾蟹贝类-虾
+122105,东方对虾［中国对虾］,Chinese white shrimp,鱼虾蟹贝类-虾
+122106,对虾,Penaeid shrimp,鱼虾蟹贝类-虾
+122107,海虾,"Shrimp, marine",鱼虾蟹贝类-虾
+122108,河虾,"Shrimp, freshwater",鱼虾蟹贝类-虾
+122109,基围虾,"Sand shrimp, greasyback shrimp",鱼虾蟹贝类-虾
+122111,龙虾,Lobster,鱼虾蟹贝类-虾
+122112,明虾,"Prawn, freshwater",鱼虾蟹贝类-虾
+122117,北极虾,,鱼虾蟹贝类-虾
+122118,九节虾（鲜）,,鱼虾蟹贝类-虾
+122119,口虾蛄［皮皮虾］,,鱼虾蟹贝类-虾
+122120,罗氏沼虾,,鱼虾蟹贝类-虾
+122121,南美白对虾,,鱼虾蟹贝类-虾
+122122,青虾,,鱼虾蟹贝类-虾
+122123,琼海虾,,鱼虾蟹贝类-虾
+122201,虾米［海米、虾仁］,"Shrimp, small to medium, dried",鱼虾蟹贝类-虾
+122202,虾脑酱,Shrimp head paste,鱼虾蟹贝类-虾
+122204,虾仁（红）,,鱼虾蟹贝类-虾
+122206,虾仁,,鱼虾蟹贝类-虾
+122301,虾仁肉丸,,鱼虾蟹贝类-虾
+123001,海蟹,"Crab, marine",鱼虾蟹贝类-蟹
+123002,河蟹,"Crab, freshwater",鱼虾蟹贝类-蟹
+123003,锯缘青蟹［青蟹］,"Mangrove crab, mud crab",鱼虾蟹贝类-蟹
+123004,梭子蟹,Blue crab,鱼虾蟹贝类-蟹
+123006,海蟹（小）,,鱼虾蟹贝类-蟹
+123007,锯缘青蟹（公，鲜）,,鱼虾蟹贝类-蟹
+123008,锯缘青蟹（母，鲜）,,鱼虾蟹贝类-蟹
+123009,大闸蟹（母）,,鱼虾蟹贝类-蟹
+123010,海蟹（公）,,鱼虾蟹贝类-蟹
+123011,海蟹（母）,,鱼虾蟹贝类-蟹
+123302,蟹膏（大闸蟹，蒸）,,鱼虾蟹贝类-蟹
+123303,蟹肉（大闸蟹，公，蒸）,,鱼虾蟹贝类-蟹
+123304,蟹黄（大闸蟹，蒸）,,鱼虾蟹贝类-蟹
+123305,蟹肉（大闸蟹，母，蒸）,,鱼虾蟹贝类-蟹
+123306,梭子蟹（公，蒸）,,鱼虾蟹贝类-蟹
+123307,梭子蟹（母，蒸）,,鱼虾蟹贝类-蟹
+124104,蛏干［蛏子缢、蛏青子］,Razor clam，dried,鱼虾蟹贝类-贝
+124105,赤贝,Arkshell clam,鱼虾蟹贝类-贝
+124110,泥蚶［血蚶、珠蚶］,Blood cockle,鱼虾蟹贝类-贝
+124113,鲜贝,Scallop,鱼虾蟹贝类-贝
+124115,贻贝（鲜）［淡菜、壳菜］,Mussel，fresh,鱼虾蟹贝类-贝
+124116,贻贝（干）［淡菜、壳菜］,Mussel，dried,鱼虾蟹贝类-贝
+124118,鲍鱼（皱纹鲍）,,鱼虾蟹贝类-贝
+124201x,蛤蜊（代表值）,clam,鱼虾蟹贝类-贝
+124202,蛤蜊（花蛤蜊）,Clam，Venus clam,鱼虾蟹贝类-贝
+124203,蛤蜊（毛蛤蜊）,Clam，Blood clam,鱼虾蟹贝类-贝
+124204,蛤蜊（秋蛤蜊）,Clam，Autumn surf clam,鱼虾蟹贝类-贝
+124205,蛤蜊（沙蛤蜊）,Clam，Surf clam，marine,鱼虾蟹贝类-贝
+124206,蛤蜊（杂色蛤蜊）,Clam，Multicolor surf clam，marine,鱼虾蟹贝类-贝
+124301x,螺（代表值）,Sea snail,鱼虾蟹贝类-贝
+124302,红螺,Red sea snail,鱼虾蟹贝类-贝
+124303,黄螺［东风螺］,Spotted babylon,鱼虾蟹贝类-贝
+124304,螺蛳,"River snail, mystery snail",鱼虾蟹贝类-贝
+124305,石螺,Stone snail,鱼虾蟹贝类-贝
+124306,田螺,Rice-paddy field snail，globular，freshwater,鱼虾蟹贝类-贝
+124307,香海螺,Fragrant sea snail，marine,鱼虾蟹贝类-贝
+124308,海蚌（鲜）,,鱼虾蟹贝类-贝
+124309,海蚌（漳港海蚌，鲜）,,鱼虾蟹贝类-贝
+124310,蛏子（焯）,,鱼虾蟹贝类-贝
+124311,缢蛏（鲜）,,鱼虾蟹贝类-贝
+124312,牛角江珧蛤（鲜）［长带子］,,鱼虾蟹贝类-贝
+124313,文蛤（鲜）,,鱼虾蟹贝类-贝
+124314,血蚶（鲜）,,鱼虾蟹贝类-贝
+124315,六角螺（鲜）,,鱼虾蟹贝类-贝
+124316,海螺肉（干）,,鱼虾蟹贝类-贝
+121102,草鱼,Grass carp,鱼虾蟹贝类-鱼
+121104,鳡鱼［猴鱼］,Sheltostsher carp，freshwater,鱼虾蟹贝类-鱼
+121106,黄颡鱼［戈牙鱼、黄鳍鱼］,Yellowhead catfish,鱼虾蟹贝类-鱼
+121107,黄鳝［鳝鱼］,"Rice eel, swamp eel",鱼虾蟹贝类-鱼
+121113,罗非鱼（莫桑比克）［非洲黑鲫鱼］,Tilapia,鱼虾蟹贝类-鱼
+121114,泥鳅,Oriental loach,鱼虾蟹贝类-鱼
+121115,青鱼［青皮鱼、青鳞鱼、青混］,Black carp,鱼虾蟹贝类-鱼
+121116,乌鳢［黑鱼、乌鱼、生鱼］,Snakehead,鱼虾蟹贝类-鱼
+121117,银鱼［面条鱼］,"Icefish, noodlefish",鱼虾蟹贝类-鱼
+121118,湟鱼［裸鲤鱼］,Naked carp,鱼虾蟹贝类-鱼
+121120,鲇鱼［胡子鲇、鲢胡、旺虾］,Catfish,鱼虾蟹贝类-鱼
+121122,鲢鱼［白鲢、胖子、连子鱼］,Silver carp,鱼虾蟹贝类-鱼
+121123,鲫鱼［喜头鱼、海附鱼］,Goldfish carp， freshwater,鱼虾蟹贝类-鱼
+121125,鲮鱼（罐头）,Mud carp， canned,鱼虾蟹贝类-鱼
+121126,鳊鱼［鲂鱼、武昌鱼］,Bream,鱼虾蟹贝类-鱼
+121127,鳗鲡［鳗鱼、河鳗］,River eel,鱼虾蟹贝类-鱼
+121128,鳙鱼［胖头鱼、摆佳鱼、花鲢鱼］,Bighead carp,鱼虾蟹贝类-鱼
+121129,鳜鱼［桂鱼、花鲫鱼］,Chinese perch,鱼虾蟹贝类-鱼
+121131,草鱼［白鲩、草包鱼］,,鱼虾蟹贝类-鱼
+121132,鲢鱼［白鲢、胖子、连子鱼］,,鱼虾蟹贝类-鱼
+121133,鲫鱼［喜头鱼、海附鱼］,,鱼虾蟹贝类-鱼
+121134,丁桂鱼,,鱼虾蟹贝类-鱼
+121135,乌鳢（野生）［黑鱼、乌鱼、生鱼］,,鱼虾蟹贝类-鱼
+121136,花骨鱼,,鱼虾蟹贝类-鱼
+121137,黄颡鱼［戈牙鱼、黄鳍鱼］,,鱼虾蟹贝类-鱼
+121138,回头鱼,,鱼虾蟹贝类-鱼
+121139,鮰鱼,,鱼虾蟹贝类-鱼
+121140,斑鳠［剑骨鱼］,,鱼虾蟹贝类-鱼
+121141,抗浪鱼,,鱼虾蟹贝类-鱼
+121142,蓝鳃太阳鱼,,鱼虾蟹贝类-鱼
+121143,钳鱼,,鱼虾蟹贝类-鱼
+121144,翘嘴红鲌（鲜）,,鱼虾蟹贝类-鱼
+121145,鲥鱼,,鱼虾蟹贝类-鱼
+121146,鳊鱼［鲂鱼、武昌鱼］,,鱼虾蟹贝类-鱼
+121147,鲟鱼,,鱼虾蟹贝类-鱼
+121148,雅鱼,,鱼虾蟹贝类-鱼
+121149,胭脂鱼（养殖）,,鱼虾蟹贝类-鱼
+121150,棒棒鱼（雅江冷水鱼）,,鱼虾蟹贝类-鱼
+121151,尖嘴鱼（雅江冷水鱼）,,鱼虾蟹贝类-鱼
+121152,胡子鱼（雅江冷水鱼）,,鱼虾蟹贝类-鱼
+121202,鲹鱼［蓝圆鲹、边鱼］,Round scad,鱼虾蟹贝类-鱼
+121203,带鱼［白带鱼、刀鱼］,Belt fish,鱼虾蟹贝类-鱼
+121205,丁香鱼（干）,Anchovy， dried,鱼虾蟹贝类-鱼
+121210,黄姑鱼［黄婆鸡］,"Yellow spotted maigre, marine",鱼虾蟹贝类-鱼
+121213,黄鲂［赤虹、老板鱼］,John Dory,鱼虾蟹贝类-鱼
+121215,绿鳍马面鲀［面包鱼、橡皮鱼］,Filefish,鱼虾蟹贝类-鱼
+121216,梅童鱼［大头仔鱼、丁珠鱼］,"Japanese lion fish, drum fish, marine",鱼虾蟹贝类-鱼
+121218,沙钻鱼［多鳞鱚、沙梭鱼、麦穗鱼］,Sand smelt,鱼虾蟹贝类-鱼
+121219,蛇鲻［沙梭鱼］,"Mullet, marine, estuarine",鱼虾蟹贝类-鱼
+121220,舌鳎［花纹舌头、舌头鱼］,Tonguefish,鱼虾蟹贝类-鱼
+121223,鲅鱼［马鲛鱼、燕鲅鱼、巴鱼］,Spanish mackerel,鱼虾蟹贝类-鱼
+121224,鲅鱼（咸）［咸马胶］,Spanish mackerel，preserved in brine,鱼虾蟹贝类-鱼
+121225,鲆［片口鱼、比目鱼］,Flatfish,鱼虾蟹贝类-鱼
+121227,鲐鱼［青鲐鱼、鲐巴鱼、青砖鱼］,Chub mackerel,鱼虾蟹贝类-鱼
+121228,鲑鱼［大马哈鱼、三文鱼］,Chum salmon,鱼虾蟹贝类-鱼
+121229,鲑鱼籽酱［大马哈鱼籽酱、三文鱼籽酱］,Caviar，chum salmon,鱼虾蟹贝类-鱼
+121232,鲨鱼（真鲨、白斑角鲨）,Shark,鱼虾蟹贝类-鱼
+121233,鲳鱼（银鲳鱼）［平鱼］,Pomfret,鱼虾蟹贝类-鱼
+121234,鲷［黑鲷、铜盆鱼、大目鱼］,Sea bream,鱼虾蟹贝类-鱼
+121236,鲽［比目鱼、凸眼鱼］,Flounder,鱼虾蟹贝类-鱼
+121238,鳓鱼［快鱼、力鱼］,Chinese herring or shad,鱼虾蟹贝类-鱼
+121239,鳕鱼［鳕狭、明太鱼］,Pacific cod,鱼虾蟹贝类-鱼
+121240,鮸鱼［鳘鱼］,Brown croaker，marine,鱼虾蟹贝类-鱼
+121241,带鱼（切段）,,鱼虾蟹贝类-鱼
+121243,金鰉鱼,,鱼虾蟹贝类-鱼
+121244,鲭鱼,,鱼虾蟹贝类-鱼
+121246,紫青低纹鮨（冰鲜）,,鱼虾蟹贝类-鱼
+121247,鮟鱇鱼,,鱼虾蟹贝类-鱼
+121248,鲳鱼（鲜，刺鲳）,,鱼虾蟹贝类-鱼
+121249,大菱鲆鱼（鲜）［多宝鱼］,,鱼虾蟹贝类-鱼
+121250,海鲈鱼（鲜）,,鱼虾蟹贝类-鱼
+121251,红鳍笛鲷［红鱼］,,鱼虾蟹贝类-鱼
+121252,黄姑鱼（鲜）,,鱼虾蟹贝类-鱼
+121253,鲅鱼［马鲛鱼］,,鱼虾蟹贝类-鱼
+121254,石斑鱼（老虎斑）,,鱼虾蟹贝类-鱼
+121255,石斑鱼（红石斑鱼）,,鱼虾蟹贝类-鱼
+121256,石斑鱼（黑石斑鱼）,,鱼虾蟹贝类-鱼
+121257,石斑鱼（花石斑鱼）,,鱼虾蟹贝类-鱼
+121258,苏眉鱼,,鱼虾蟹贝类-鱼
+121259,青衣（红色）,,鱼虾蟹贝类-鱼
+121260,青衣（孔雀绿色）,,鱼虾蟹贝类-鱼
+121261,笠鱼,,鱼虾蟹贝类-鱼
+121262,金枪鱼肉,,鱼虾蟹贝类-鱼
+121263,鲅鱼肉［马鲛鱼肉］,,鱼虾蟹贝类-鱼
+121264,刺泡鱼［刺鲍鱼］,,鱼虾蟹贝类-鱼
+121302,鱼奇油［鱼露、虾油］,"*Yuqiyou*, fermented fishes and shrimps with salt",鱼虾蟹贝类-鱼
+121401,草鱼（熏）,,鱼虾蟹贝类-鱼
+121402,丁香鱼（香辣味）,,鱼虾蟹贝类-鱼

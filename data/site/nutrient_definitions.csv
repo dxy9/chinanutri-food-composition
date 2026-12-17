@@ -1,0 +1,32 @@
+﻿group,nutrient_name,nutrient_name_cn,nutrient_name_en,unit,units_seen,value_rows,empty_rows
+能量与相关成分,食部(Edible),食部,Edible,%,%,1344,12
+能量与相关成分,水分(Water),水分,Water,g,g,1348,8
+能量与相关成分,能量(Energy),能量,Energy,kJ,kJ,1356,0
+能量与相关成分,蛋白质(Protein),蛋白质,Protein,g,g,1295,61
+能量与相关成分,脂肪(Fat),脂肪,Fat,g,g,1271,85
+能量与相关成分,胆固醇(Cholesterol),胆固醇,Cholesterol,mg,mg,733,623
+能量与相关成分,灰分(Ash),灰分,Ash,g,g,1300,56
+能量与相关成分,碳水化合物(CHO),碳水化合物,CHO,g,g,1356,0
+能量与相关成分,总膳食纤维(Dietary fiber),总膳食纤维,Dietary fiber,g,g,243,1113
+维生素,胡萝卜素(Carotene),胡萝卜素,Carotene,μg,μg,792,564
+维生素,维生素A(Vitamin),维生素A,Vitamin,μg,μg,677,679
+维生素,α-TE,α-TE,,mg,mg,1356,0
+维生素,硫胺素(Thiamin),硫胺素,Thiamin,mg,mg,1209,147
+维生素,核黄素(Riboflavin),核黄素,Riboflavin,mg,mg,1254,102
+维生素,烟酸(Niacin),烟酸,Niacin,mg,mg,1215,141
+维生素,维生素C(Vitamin C),维生素C,Vitamin C,mg,mg,785,571
+矿物质,钙(Ca),钙,Ca,mg,mg,1304,52
+矿物质,磷(P),磷,P,mg,mg,1304,52
+矿物质,钾(K),钾,K,mg,mg,1276,80
+矿物质,钠(Na),钠,Na,mg,mg,1286,70
+矿物质,镁(Mg),镁,Mg,mg,mg,1275,81
+矿物质,铁(Fe),铁,Fe,mg,mg,1302,54
+矿物质,锌(Zn),锌,Zn,mg,mg,1277,79
+矿物质,硒(Se),硒,Se,μg,μg,1204,152
+矿物质,铜(Cu),铜,Cu,mg,mg,1280,76
+矿物质,锰(Mn),锰,Mn,mg,mg,1233,123
+矿物质,碘(I),碘,I,μg,μg,457,899
+脂肪酸,饱和脂肪酸(SFA),饱和脂肪酸,SFA,%,%,1356,0
+脂肪酸,单不饱和脂肪酸(MUFA),单不饱和脂肪酸,MUFA,%,%,1356,0
+脂肪酸,多不饱和脂肪酸(PUFA),多不饱和脂肪酸,PUFA,%,%,1356,0
+脂肪酸,合计(Total),合计,Total,%,%,1356,0

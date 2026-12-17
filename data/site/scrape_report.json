@@ -1,0 +1,98 @@
+{
+  "generated_at": "2026-12-17T16:59:07+08:00",
+  "source": {
+    "index": "https://nlc.chinanutri.cn/fq/",
+    "list_api": "https://nlc.chinanutri.cn/fq/FoodInfoQueryAction!queryFoodInfoList.do",
+    "detail_template": "https://nlc.chinanutri.cn/fq/foodinfo/{food_id}.html"
+  },
+  "tool": {
+    "workers": 3,
+    "delay_seconds": 0.35,
+    "save_html": true,
+    "limit": null
+  },
+  "selection": {
+    "limit": null,
+    "site_total_items": 1356,
+    "planned": 1356
+  },
+  "timing": {
+    "this_run_seconds": 0.11
+  },
+  "results": {
+    "records_in_file": 1356,
+    "scraped_in_selection": 1356,
+    "missing_in_selection": 0,
+    "failed_this_run": 0,
+    "bad_jsonl_lines": 0
+  },
+  "export": {
+    "count": 1356,
+    "nutrient_names": [
+      "食部(Edible)",
+      "水分(Water)",
+      "能量(Energy)",
+      "蛋白质(Protein)",
+      "脂肪(Fat)",
+      "胆固醇(Cholesterol)",
+      "灰分(Ash)",
+      "碳水化合物(CHO)",
+      "总膳食纤维(Dietary fiber)",
+      "胡萝卜素(Carotene)",
+      "维生素A(Vitamin)",
+      "α-TE",
+      "硫胺素(Thiamin)",
+      "核黄素(Riboflavin)",
+      "烟酸(Niacin)",
+      "维生素C(Vitamin C)",
+      "钙(Ca)",
+      "磷(P)",
+      "钾(K)",
+      "钠(Na)",
+      "镁(Mg)",
+      "铁(Fe)",
+      "锌(Zn)",
+      "硒(Se)",
+      "铜(Cu)",
+      "锰(Mn)",
+      "碘(I)",
+      "饱和脂肪酸(SFA)",
+      "单不饱和脂肪酸(MUFA)",
+      "多不饱和脂肪酸(PUFA)",
+      "合计(Total)"
+    ]
+  },
+  "validation": {
+    "nutrient_count_distribution": {
+      "31": 1356
+    },
+    "list_value_mismatches": {
+      "count": 0,
+      "ids": [],
+      "examples": []
+    },
+    "list_value_length_mismatches": {
+      "count": 0,
+      "ids": []
+    },
+    "name_mismatches": {
+      "count": 0,
+      "ids": []
+    },
+    "page_id_mismatches": {
+      "count": 0,
+      "ids": []
+    },
+    "missing_category_ids": [],
+    "missing_subcategory_ids": [
+      1571,
+      1613
+    ],
+    "missing_name_ids": [],
+    "missing_statement_ids": [],
+    "missing_note_ids": [],
+    "raw_html_missing_ids": []
+  },
+  "missing": [],
+  "failures_this_run": []
+}

@@ -67,7 +67,6 @@ VOID_TAGS = {
 WS_RE = re.compile(r"\s+")
 NUMBER_UNIT_RE = re.compile(r"^(?P<number>[<>]?\d+(?:\.\d+)?)\s*(?P<unit>[^\d\s]+)?$")
 NAME_RE = re.compile(r"^(.*?)[（(]\s*([^()（）]*?)\s*[)）]\s*$")
-YEAR_MONTH_DAY_RE = re.compile(r"\d{8}")
 
 PRINT_LOCK = threading.Lock()
 WRITE_LOCK = threading.Lock()
@@ -662,6 +661,18 @@ def read_jsonl_records(path: Path) -> tuple[list[dict[str, Any]], int]:
     return [records[food_id] for food_id in sorted(records)], bad_lines
 
 
+def write_jsonl_records(path: Path, records: list[dict[str, Any]]) -> None:
+    """把记录按 id 去重排序后原子写回，保证断点续跑文件也是干净的一行一条。"""
+    unique: dict[int, dict[str, Any]] = {}
+    for record in records:
+        unique[int(record["id"])] = record
+    temp_path = path.with_name(path.name + ".tmp")
+    with temp_path.open("w", encoding="utf-8") as file:
+        for food_id in sorted(unique):
+            file.write(json.dumps(unique[food_id], ensure_ascii=False, separators=(",", ":")) + "\n")
+    temp_path.replace(path)
+
+
 def save_raw_html(raw_dir: Path, food_id: int, html: str) -> str:
     raw_dir.mkdir(parents=True, exist_ok=True)
     relative_path = Path("raw_html") / f"{food_id}.html.gz"
@@ -1191,6 +1202,8 @@ def main(argv: list[str] | None = None) -> int:
 
     items_by_id = {int(item["id"]): item for item in items}
     records, failures, scrape_report = scrape_details(items, client, args, out_dir)
+    if records:
+        write_jsonl_records(out_dir / "foods.jsonl", records)
     log(
         f"详情抓取结束：文件内 {len(records)} 条，"
         f"本次成功 {len(records) - scrape_report['results']['missing_in_selection']} 条，"
